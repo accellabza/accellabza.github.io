@@ -1,7 +1,6 @@
-[README.md](https://github.com/user-attachments/files/36380448/README.md)
 # ACCEL Lab website
 
-Website of the **Anthropogenic Coastal Change and Ecology of Larvae (ACCEL) lab**, hosted on GitHub Pages.
+Website of the **Anthropogenic Coastal Change and the Ecology of Larvae (ACCEL) lab**, hosted on GitHub Pages.
 
 It is a plain static site with no build step. Every page reads its content from the files in `data/`, so most updates mean editing one file in GitHub's web editor and committing.
 
@@ -25,9 +24,9 @@ Every photo frame on the site looks for a file in `assets/img/`. Until the file 
 | File | Where it appears | Suggested shot |
 |---|---|---|
 | `hero.jpg` | Top of the homepage, full width | Wide landscape of mangroves or an estuary (at least 2400 px wide) |
-| `larva.jpg` | Homepage and Research | A larva under the microscope |
-| `mangroves.jpg` | Homepage and Research | Mangrove roots or forest |
-| `fieldwork.jpg` | Homepage and Research | Plankton tow or fieldwork |
+| `complexity.jpg` | Homepage and Research: habitat complexity | Mangrove roots, a kelp holdfast or 3D imaging work |
+| `climate.jpg` | Homepage and Research: climate change | A crab or larva, or a heat-tolerance experiment |
+| `plastics.jpg` | Homepage and Research: plastics | Plastic debris in a mangrove, or animals with plastic |
 | `sampling.jpg` | Homepage data section | Instruments or sampling at a site |
 | `team-field.jpg` | Join us | The team in the field |
 

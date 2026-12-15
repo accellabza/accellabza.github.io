@@ -1,13 +1,14 @@
 [
   {
-    "name": "Principal Investigator",
-    "role": "Lab Director",
+    "name": "Dr Lyle Vorsatz",
+    "role": "Lecturer and lab director",
     "group": "Principal Investigator",
-    "bio": "Replace with a short bio: research interests in larval ecology, estuaries and mangrove responses to global change.",
-    "email": "pi@example.edu",
-    "website": "",
-    "scholar": "",
-    "photo": ""
+    "bio": "Lyle studies how pollution, habitat degradation and climate change affect adult and larval invertebrates and fish, and how those changes scale up to whole ecosystems. Interests: larval ecology, ecophysiology, mangrove ecology, complexity-biodiversity dynamics, plastics, bioinvasions and global change.",
+    "email": "lyle.vorsatz@uct.ac.za",
+    "scholar": "https://scholar.google.co.za/citations?user=UfhFiYQAAAAJ&hl=en",
+    "photo": "",
+    "researchgate": "https://www.researchgate.net/profile/Lyle-Vorsatz",
+    "website": ""
   },
   {
     "name": "Postdoc Name",

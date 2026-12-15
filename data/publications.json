@@ -1,29 +1,225 @@
 [
   {
     "year": 2026,
-    "title": "Example title: Warming alters larval supply to mangrove-fringed estuaries",
-    "authors": "Author A, Author B, PI Name",
-    "journal": "Journal Name",
-    "volume": "12(3): 100–115",
+    "title": "Plastic bag deposition alters the macrofaunal structure and function in mangrove mudflats: temporary refuge or ecological trap?",
+    "authors": "Vorsatz LD, So MWK, Cheung CO, Hickey V, Not C, Cannicci S",
+    "journal": "Marine Pollution Bulletin",
+    "volume": "",
+    "doi": "10.1016/j.marpolbul.2026.120555",
+    "url": "",
+    "tags": [
+      "Plastics",
+      "Mangroves"
+    ],
+    "thumb": "assets/img/thumbs/plastic-bag-experiment.jpg"
+  },
+  {
+    "year": 2026,
+    "title": "Structural complexity drives taxonomic and functional diversity in kelp holdfast communities",
+    "authors": "Vorsatz LD, Roberts C, Reddy MM",
+    "journal": "Hydrobiologia",
+    "volume": "",
+    "doi": "10.1007/s10750-026-06360-3",
+    "url": "",
+    "tags": [
+      "Habitat complexity",
+      "Kelp forests"
+    ],
+    "thumb": "assets/img/complexity-wide.jpg"
+  },
+  {
+    "year": 2026,
+    "title": "Divergent respiratory modes drive differences in heat tolerance and habitat use among tropical intertidal crabs",
+    "authors": "Jimenez PJ, Vorsatz LD, Cannicci S",
+    "journal": "Journal of Experimental Biology",
+    "volume": "",
     "doi": "",
-    "tags": ["Larvae", "Climate change", "Mangroves"]
+    "url": "",
+    "tags": [
+      "Climate change",
+      "Ecophysiology"
+    ]
   },
   {
     "year": 2025,
-    "title": "Example title: Salinity gradients structure recruitment in tropical estuaries",
-    "authors": "Author C, PI Name",
-    "journal": "Journal Name",
+    "title": "Phylogeny of respiratory adaptations and local temperature extremes shape the thermal vulnerability of intertidal crabs",
+    "authors": "Jimenez PJ, Vorsatz LD, Satyanarayana B, Cannicci S",
+    "journal": "Functional Ecology",
     "volume": "",
-    "doi": "",
-    "tags": ["Estuaries", "Recruitment"]
+    "doi": "10.1111/1365-2435.70135",
+    "url": "",
+    "tags": [
+      "Climate change",
+      "Ecophysiology"
+    ]
   },
   {
-    "year": 2024,
-    "title": "Example title: Mangrove loss and population-to-ecosystem consequences for coastal fauna",
-    "authors": "PI Name, Author D",
-    "journal": "Journal Name",
+    "year": 2025,
+    "title": "Anthropogenic marine debris accumulation and its ecological impact on the highly urbanized mangroves of Hong Kong",
+    "authors": "Vorsatz LD, So MWK, Cheung CO, Not C, Cannicci S",
+    "journal": "Marine Pollution Bulletin",
+    "volume": "211: 117447",
+    "doi": "10.1016/j.marpolbul.2024.117447",
+    "url": "",
+    "tags": [
+      "Plastics",
+      "Mangroves"
+    ]
+  },
+  {
+    "year": 2023,
+    "title": "Anthropogenic debris pollution in peri-urban mangroves of South China: Spatial, seasonal, and environmental drivers in Hong Kong",
+    "authors": "Vorsatz LD, So MWK, Not C, Cannicci S",
+    "journal": "Marine Pollution Bulletin",
+    "volume": "",
+    "doi": "10.1016/j.marpolbul.2023.115495",
+    "url": "",
+    "tags": [
+      "Plastics",
+      "Mangroves"
+    ]
+  },
+  {
+    "year": 2023,
+    "title": "The role of mangrove crabs, the key macrofaunal bioengineers, in microplastic production in tropical coastal forests",
+    "authors": "So MWK, Vorsatz LD, Cannicci S, Not C",
+    "journal": "Regional Studies in Marine Science",
     "volume": "",
     "doi": "",
-    "tags": ["Mangroves", "Ecosystems"]
+    "url": "",
+    "tags": [
+      "Plastics",
+      "Mangroves"
+    ]
+  },
+  {
+    "year": 2022,
+    "title": "Fine scale environmental variability and physiological tolerance influence invertebrate larval communities from a human-impacted mangrove in Hong Kong",
+    "authors": "Vorsatz LD, Porri F, Pattrick P, Cannicci S",
+    "journal": "Regional Environmental Change",
+    "volume": "",
+    "doi": "",
+    "url": "",
+    "tags": [
+      "Larvae",
+      "Mangroves",
+      "Ecophysiology"
+    ]
+  },
+  {
+    "year": 2022,
+    "title": "Temperature extremes and sex-related physiology, not environmental variability, are key in explaining thermal sensitivity of bimodal-breathing intertidal crabs",
+    "authors": "Jimenez PJ, Vorsatz LD, Costa TM, Cannicci S",
+    "journal": "Frontiers in Marine Science",
+    "volume": "",
+    "doi": "10.3389/fmars.2022.858280",
+    "url": "",
+    "tags": [
+      "Climate change",
+      "Ecophysiology"
+    ]
+  },
+  {
+    "year": 2022,
+    "title": "Fate of plastic in the environment: From macro to nano by macrofauna",
+    "authors": "So MWK, Vorsatz LD, Cannicci S, Not C",
+    "journal": "Environmental Pollution",
+    "volume": "",
+    "doi": "",
+    "url": "",
+    "tags": [
+      "Plastics"
+    ]
+  },
+  {
+    "year": 2021,
+    "title": "Thermal sensitivity in dual-breathing ectotherms: Embryos and mothers determine species' vulnerability to climate change",
+    "authors": "Vorsatz LD, Mostert, McQuaid CD, et al.",
+    "journal": "Limnology and Oceanography Letters",
+    "volume": "",
+    "doi": "",
+    "url": "",
+    "tags": [
+      "Climate change",
+      "Ecophysiology"
+    ]
+  },
+  {
+    "year": 2021,
+    "title": "Landward zones of mangroves are sinks for both land and water borne anthropogenic debris",
+    "authors": "Luo YY, Vorsatz LD, Not C, Cannicci S",
+    "journal": "Science of the Total Environment",
+    "volume": "",
+    "doi": "10.1016/j.scitotenv.2021.151809",
+    "url": "",
+    "tags": [
+      "Plastics",
+      "Mangroves"
+    ]
+  },
+  {
+    "year": 2021,
+    "title": "Fine-scale conditions across mangrove microhabitats and larval ontogeny contributes to the thermal physiology of early stage brachyurans (Crustacea: Decapoda)",
+    "authors": "Vorsatz LD, Pattrick P, Porri F",
+    "journal": "Conservation Physiology",
+    "volume": "",
+    "doi": "",
+    "url": "",
+    "tags": [
+      "Larvae",
+      "Mangroves",
+      "Ecophysiology"
+    ]
+  },
+  {
+    "year": 2021,
+    "title": "Ecological scaling in mangroves: The role of microhabitats for the distribution of larval assemblages",
+    "authors": "Vorsatz LD, Pattrick P, Porri F",
+    "journal": "Estuarine, Coastal and Shelf Science",
+    "volume": "",
+    "doi": "",
+    "url": "",
+    "tags": [
+      "Larvae",
+      "Mangroves",
+      "Habitat complexity"
+    ]
+  },
+  {
+    "year": 2021,
+    "title": "Quantifying the in situ 3-dimensional structural complexity of mangrove tree root systems: Biotic and abiotic implications at the microhabitat scale",
+    "authors": "Vorsatz LD, Pattrick P, Porri F",
+    "journal": "Ecological Indicators",
+    "volume": "",
+    "doi": "",
+    "url": "",
+    "tags": [
+      "Habitat complexity",
+      "Mangroves"
+    ]
+  },
+  {
+    "year": 2019,
+    "title": "Observations on the biology and seasonal variation in feeding of the east coast round herring Etrumeus wongratanai (Clupeiformes), off Scottburgh, KwaZulu-Natal, South Africa",
+    "authors": "Vorsatz LD, van der Lingen CD, Gibbons MJ",
+    "journal": "Journal of Fish Biology",
+    "volume": "",
+    "doi": "",
+    "url": "",
+    "tags": [
+      "Fish"
+    ]
+  },
+  {
+    "year": 2015,
+    "title": "Diet and gill morphology of the East Coast redeye round herring Etrumeus wongratanai off KwaZulu-Natal, South Africa",
+    "authors": "Vorsatz LD, van der Lingen CD, Gibbons MJ",
+    "journal": "African Journal of Marine Science",
+    "volume": "",
+    "doi": "",
+    "url": "",
+    "tags": [
+      "Fish"
+    ]
   }
 ]

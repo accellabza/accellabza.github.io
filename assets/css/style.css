@@ -56,7 +56,7 @@ body:not(.has-hero) .site-header { position: static; border-bottom: 1px solid va
 /* ---------- Photo frames ----------
    <figure class="ph"> shows a colour field + caption until the image file exists. */
 .ph { position: relative; margin: 0; background: var(--estuary); overflow: hidden; }
-.ph img { width: 100%; height: 100%; object-fit: cover; }
+.ph img, .ph video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .ph figcaption { position: absolute; left: 0; bottom: 0; padding: 10px 14px; color: rgba(255,255,255,.82); font-size: .8rem; }
 .ph.mud { background: var(--mud); } .ph.water { background: var(--water); } .ph.sediment { background: var(--sediment); }
 .ph.has-img figcaption { color: rgba(255,255,255,.9); text-shadow: 0 1px 2px rgba(0,0,0,.4); }
@@ -81,15 +81,13 @@ body:not(.has-hero) .site-header { position: static; border-bottom: 1px solid va
 @media (max-width: 860px) { .intro { grid-template-columns: 1fr; gap: 40px; padding-top: 56px; padding-bottom: 56px; } }
 
 /* ---------- Research mosaic ---------- */
-.mosaic { display: grid; grid-template-columns: 1.35fr 1fr; grid-template-rows: auto auto; gap: 48px 32px; padding-bottom: 104px; }
-.mosaic .theme:first-child { grid-row: span 2; }
-.theme .ph { aspect-ratio: 4 / 3; margin-bottom: 18px; }
-.mosaic .theme:first-child .ph { aspect-ratio: 4 / 5; }
+.mosaic { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px 32px; padding-bottom: 104px; }
+.theme .ph { aspect-ratio: 3 / 2; margin-bottom: 18px; }
 .theme h3 { font-size: 1.4rem; margin-bottom: .35em; }
 .theme h3 a { color: inherit; text-decoration: none; }
 .theme h3 a:hover { text-decoration: underline; }
 .theme p { color: var(--muted); margin: 0; }
-@media (max-width: 860px) { .mosaic { grid-template-columns: 1fr; } .mosaic .theme:first-child { grid-row: auto; } .mosaic .theme:first-child .ph { aspect-ratio: 4 / 3; } }
+@media (max-width: 760px) { .mosaic { grid-template-columns: 1fr; } }
 
 /* ---------- Generic sections ---------- */
 .section { padding: 88px 0; border-top: 1px solid var(--rule); }
@@ -226,3 +224,25 @@ input, select { font: inherit; font-size: 1rem; padding: 10px 12px; border: 1px 
 .people-grid.compact .links { display: none; }
 #recent-pubs .pub:first-child { border-top: 0; padding-top: 0; }
 .hero .ph img { object-position: 50% 55%; }
+
+.page-head .keywords { font-size: 1rem; color: var(--muted); }
+.theme-pubs { margin-top: 28px; border-top: 1px solid var(--rule); padding-top: 18px; font-size: .95rem; }
+.theme-pubs h3 { font-size: 1rem; margin-bottom: 10px; }
+.theme-pubs p { margin: 0 0 10px; }
+.theme-pubs span { color: var(--muted); }
+.theme .ph img { object-position: 50% 50%; }
+.ph.has-img figcaption { right: 0; padding-top: 28px; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.5)); text-shadow: none; }
+.hero .ph.has-img figcaption { left: auto; background: none; text-shadow: 0 1px 2px rgba(0,0,0,.5); }
+
+/* Thumbnails on news and publications */
+.news-item.with-thumb { grid-template-columns: 9rem minmax(0, 1fr) 13rem; }
+.news-item .thumb { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--wash); }
+.news-item .thumb img, .pub img.thumb { width: 100%; height: 100%; object-fit: cover; }
+.pub.with-thumb { display: grid; grid-template-columns: minmax(0, 1fr) 9rem; gap: 24px; align-items: start; max-width: 60rem; }
+.pub img.thumb { aspect-ratio: 3 / 2; height: auto; }
+@media (max-width: 640px) {
+  .news-item.with-thumb { grid-template-columns: 1fr; }
+  .news-item .thumb { max-width: 20rem; order: -1; }
+  .pub.with-thumb { grid-template-columns: minmax(0, 1fr) 6rem; gap: 14px; }
+}
+.page-banner { height: auto; aspect-ratio: 16 / 7; max-height: 620px; }

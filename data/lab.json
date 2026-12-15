@@ -1,9 +1,9 @@
 {
   "shortName": "ACCEL",
   "fullName": "Anthropogenic Coastal Change and the Ecology of Larvae Lab",
-  "institution": "University of Cape Town",
+  "institution": "Department of Biological Sciences, University of Cape Town",
   "address": "Rondebosch, Cape Town, South Africa",
-  "email": "accel-lab@example.edu",
+  "email": "lyle.vorsatz@uct.ac.za",
   "dataLicense": "CC BY 4.0",
   "acknowledgement": "Replace with a land or country acknowledgement for the place where the lab works, or delete this text to hide it.",
   "socials": {
@@ -11,17 +11,17 @@
     "x": "",
     "linkedin": "",
     "github": "",
-    "scholar": "",
+    "scholar": "https://scholar.google.co.za/citations?user=UfhFiYQAAAAJ&hl=en",
     "orcid": "",
-    "researchgate": ""
+    "researchgate": "https://www.researchgate.net/profile/Lyle-Vorsatz"
   },
-  "photoCredits": "",
+  "photoCredits": "Photos by Lyle Vorsatz.",
   "question": "How does a changing coast reach its smallest animals, and what happens next?",
   "director": {
-    "name": "Principal Investigator",
-    "title": "Lab director",
-    "scholar": "",
+    "name": "Dr Lyle Vorsatz",
+    "title": "Lecturer",
+    "scholar": "https://scholar.google.co.za/citations?user=UfhFiYQAAAAJ&hl=en",
     "orcid": "",
-    "researchgate": ""
+    "researchgate": "https://www.researchgate.net/profile/Lyle-Vorsatz"
   }
 }

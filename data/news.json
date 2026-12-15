@@ -1,37 +1,18 @@
 [
   {
-    "date": "2026-12-01",
-    "type": "Opportunity",
-    "title": "PhD position: larval thermal tolerance in mangrove estuaries",
-    "text": "We are recruiting a PhD student to study how warming affects crab and fish larvae in mangrove-fringed estuaries. See Join us for details.",
-    "link": "join.html"
-  },
-  {
-    "date": "2026-11-12",
+    "date": "2026-11",
     "type": "Publication",
-    "title": "New paper on warming and larval supply",
-    "text": "Our latest study shows how warmer water changes the timing and size of larval supply to mangrove estuaries.",
-    "link": "publications.html"
+    "title": "New paper: plastic bags on mangrove mudflats",
+    "text": "Our experiment in two Hong Kong mangrove mudflats shows that discarded plastic bags change which animals live in the sediment and what they do there, offering a temporary refuge that may turn into an ecological trap. Published in Marine Pollution Bulletin.",
+    "link": "https://doi.org/10.1016/j.marpolbul.2026.120555",
+    "thumb": "assets/img/thumbs/plastic-bag-experiment.jpg"
   },
   {
-    "date": "2026-10-20",
-    "type": "Data",
-    "title": "Monitoring data now online",
-    "text": "Temperature, salinity and larval density from our long-term estuary sites can now be explored and downloaded.",
-    "link": "data.html"
-  },
-  {
-    "date": "2026-09-05",
-    "type": "Fieldwork",
-    "title": "Spring sampling season underway",
-    "text": "The team is back in the field for night plankton tows across our estuary transects.",
-    "link": ""
-  },
-  {
-    "date": "2026-08-14",
-    "type": "Media",
-    "title": "ACCEL in the news",
-    "text": "Our work on mangrove loss and coastal fauna was featured in a local news story.",
-    "link": ""
+    "date": "2026-09-02",
+    "type": "Publication",
+    "title": "New paper: what makes kelp holdfasts so diverse",
+    "text": "We compared 3D imaging methods for measuring the structure of kelp holdfasts and show that structural complexity drives both the taxonomic and functional diversity of the animals living inside them. Published open access in Hydrobiologia.",
+    "link": "https://doi.org/10.1007/s10750-026-06360-3",
+    "thumb": "assets/img/complexity-wide.jpg"
   }
 ]

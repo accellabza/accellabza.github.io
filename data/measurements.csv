@@ -1,289 +1,169 @@
 site_id,date,variable,value,unit
-S01,2022-01-15,Water temperature,24.9,°C
-S01,2022-01-15,Salinity,35.0,PSU
-S01,2022-01-15,Larval density,164.5,ind/m³
-S01,2022-04-15,Water temperature,21.7,°C
-S01,2022-04-15,Salinity,28.9,PSU
-S01,2022-04-15,Larval density,102.4,ind/m³
-S01,2022-07-15,Water temperature,18.3,°C
-S01,2022-07-15,Salinity,24.1,PSU
-S01,2022-07-15,Larval density,42.4,ind/m³
-S01,2022-10-15,Water temperature,21.5,°C
-S01,2022-10-15,Salinity,29.8,PSU
-S01,2022-10-15,Larval density,105.0,ind/m³
-S01,2023-01-15,Water temperature,24.6,°C
-S01,2023-01-15,Salinity,33.8,PSU
-S01,2023-01-15,Larval density,157.3,ind/m³
-S01,2023-04-15,Water temperature,22.1,°C
-S01,2023-04-15,Salinity,30.1,PSU
-S01,2023-04-15,Larval density,96.8,ind/m³
-S01,2023-07-15,Water temperature,17.5,°C
-S01,2023-07-15,Salinity,25.4,PSU
-S01,2023-07-15,Larval density,60.9,ind/m³
-S01,2023-10-15,Water temperature,21.7,°C
-S01,2023-10-15,Salinity,29.0,PSU
-S01,2023-10-15,Larval density,104.8,ind/m³
-S01,2024-01-15,Water temperature,24.8,°C
-S01,2024-01-15,Salinity,34.6,PSU
-S01,2024-01-15,Larval density,157.4,ind/m³
-S01,2024-04-15,Water temperature,21.2,°C
-S01,2024-04-15,Salinity,28.2,PSU
-S01,2024-04-15,Larval density,94.5,ind/m³
-S01,2024-07-15,Water temperature,18.1,°C
-S01,2024-07-15,Salinity,24.8,PSU
-S01,2024-07-15,Larval density,48.0,ind/m³
-S01,2024-10-15,Water temperature,21.5,°C
-S01,2024-10-15,Salinity,29.4,PSU
-S01,2024-10-15,Larval density,112.3,ind/m³
-S01,2025-01-15,Water temperature,24.1,°C
-S01,2025-01-15,Salinity,34.4,PSU
-S01,2025-01-15,Larval density,147.5,ind/m³
-S01,2025-04-15,Water temperature,21.2,°C
-S01,2025-04-15,Salinity,28.7,PSU
-S01,2025-04-15,Larval density,114.3,ind/m³
-S01,2025-07-15,Water temperature,18.4,°C
-S01,2025-07-15,Salinity,23.6,PSU
-S01,2025-07-15,Larval density,36.3,ind/m³
-S01,2025-10-15,Water temperature,21.2,°C
-S01,2025-10-15,Salinity,30.0,PSU
-S01,2025-10-15,Larval density,90.9,ind/m³
-S02,2022-01-15,Water temperature,24.6,°C
-S02,2022-01-15,Salinity,33.9,PSU
-S02,2022-01-15,Larval density,141.3,ind/m³
-S02,2022-04-15,Water temperature,21.7,°C
-S02,2022-04-15,Salinity,29.4,PSU
-S02,2022-04-15,Larval density,106.1,ind/m³
-S02,2022-07-15,Water temperature,19.0,°C
-S02,2022-07-15,Salinity,24.2,PSU
-S02,2022-07-15,Larval density,44.3,ind/m³
-S02,2022-10-15,Water temperature,20.8,°C
-S02,2022-10-15,Salinity,29.4,PSU
-S02,2022-10-15,Larval density,93.3,ind/m³
-S02,2023-01-15,Water temperature,24.2,°C
-S02,2023-01-15,Salinity,33.0,PSU
-S02,2023-01-15,Larval density,145.4,ind/m³
-S02,2023-04-15,Water temperature,21.1,°C
-S02,2023-04-15,Salinity,29.9,PSU
-S02,2023-04-15,Larval density,81.6,ind/m³
-S02,2023-07-15,Water temperature,17.7,°C
-S02,2023-07-15,Salinity,24.1,PSU
-S02,2023-07-15,Larval density,55.2,ind/m³
-S02,2023-10-15,Water temperature,21.6,°C
-S02,2023-10-15,Salinity,27.5,PSU
-S02,2023-10-15,Larval density,77.6,ind/m³
-S02,2024-01-15,Water temperature,24.5,°C
-S02,2024-01-15,Salinity,33.4,PSU
-S02,2024-01-15,Larval density,144.1,ind/m³
-S02,2024-04-15,Water temperature,21.8,°C
-S02,2024-04-15,Salinity,29.8,PSU
-S02,2024-04-15,Larval density,99.6,ind/m³
-S02,2024-07-15,Water temperature,18.5,°C
-S02,2024-07-15,Salinity,24.3,PSU
-S02,2024-07-15,Larval density,56.5,ind/m³
-S02,2024-10-15,Water temperature,21.6,°C
-S02,2024-10-15,Salinity,29.3,PSU
-S02,2024-10-15,Larval density,102.9,ind/m³
-S02,2025-01-15,Water temperature,23.7,°C
-S02,2025-01-15,Salinity,34.9,PSU
-S02,2025-01-15,Larval density,161.2,ind/m³
-S02,2025-04-15,Water temperature,21.6,°C
-S02,2025-04-15,Salinity,27.5,PSU
-S02,2025-04-15,Larval density,93.1,ind/m³
-S02,2025-07-15,Water temperature,18.7,°C
-S02,2025-07-15,Salinity,22.6,PSU
-S02,2025-07-15,Larval density,41.8,ind/m³
-S02,2025-10-15,Water temperature,21.8,°C
-S02,2025-10-15,Salinity,28.0,PSU
-S02,2025-10-15,Larval density,111.6,ind/m³
-S03,2022-01-15,Water temperature,26.5,°C
-S03,2022-01-15,Salinity,37.7,PSU
-S03,2022-01-15,Larval density,190.9,ind/m³
-S03,2022-04-15,Water temperature,23.7,°C
-S03,2022-04-15,Salinity,31.3,PSU
-S03,2022-04-15,Larval density,136.2,ind/m³
-S03,2022-07-15,Water temperature,20.4,°C
-S03,2022-07-15,Salinity,27.4,PSU
-S03,2022-07-15,Larval density,73.3,ind/m³
-S03,2022-10-15,Water temperature,23.6,°C
-S03,2022-10-15,Salinity,30.6,PSU
-S03,2022-10-15,Larval density,126.9,ind/m³
-S03,2023-01-15,Water temperature,26.2,°C
-S03,2023-01-15,Salinity,36.4,PSU
-S03,2023-01-15,Larval density,181.0,ind/m³
-S03,2023-04-15,Water temperature,22.9,°C
-S03,2023-04-15,Salinity,33.8,PSU
-S03,2023-04-15,Larval density,141.1,ind/m³
-S03,2023-07-15,Water temperature,20.5,°C
-S03,2023-07-15,Salinity,25.8,PSU
-S03,2023-07-15,Larval density,82.6,ind/m³
-S03,2023-10-15,Water temperature,22.9,°C
-S03,2023-10-15,Salinity,32.0,PSU
-S03,2023-10-15,Larval density,137.5,ind/m³
-S03,2024-01-15,Water temperature,26.3,°C
-S03,2024-01-15,Salinity,37.1,PSU
-S03,2024-01-15,Larval density,195.3,ind/m³
-S03,2024-04-15,Water temperature,23.5,°C
-S03,2024-04-15,Salinity,32.6,PSU
-S03,2024-04-15,Larval density,141.6,ind/m³
-S03,2024-07-15,Water temperature,20.4,°C
-S03,2024-07-15,Salinity,27.3,PSU
-S03,2024-07-15,Larval density,82.4,ind/m³
-S03,2024-10-15,Water temperature,23.5,°C
-S03,2024-10-15,Salinity,32.2,PSU
-S03,2024-10-15,Larval density,136.6,ind/m³
-S03,2025-01-15,Water temperature,26.8,°C
-S03,2025-01-15,Salinity,36.6,PSU
-S03,2025-01-15,Larval density,193.9,ind/m³
-S03,2025-04-15,Water temperature,23.6,°C
-S03,2025-04-15,Salinity,31.9,PSU
-S03,2025-04-15,Larval density,141.6,ind/m³
-S03,2025-07-15,Water temperature,21.0,°C
-S03,2025-07-15,Salinity,28.3,PSU
-S03,2025-07-15,Larval density,89.4,ind/m³
-S03,2025-10-15,Water temperature,23.4,°C
-S03,2025-10-15,Salinity,32.0,PSU
-S03,2025-10-15,Larval density,135.5,ind/m³
-S04,2022-01-15,Water temperature,23.6,°C
-S04,2022-01-15,Salinity,33.5,PSU
-S04,2022-01-15,Larval density,145.4,ind/m³
-S04,2022-04-15,Water temperature,20.6,°C
-S04,2022-04-15,Salinity,29.8,PSU
-S04,2022-04-15,Larval density,91.1,ind/m³
-S04,2022-07-15,Water temperature,17.6,°C
-S04,2022-07-15,Salinity,22.9,PSU
-S04,2022-07-15,Larval density,31.3,ind/m³
-S04,2022-10-15,Water temperature,20.8,°C
-S04,2022-10-15,Salinity,26.0,PSU
-S04,2022-10-15,Larval density,84.1,ind/m³
-S04,2023-01-15,Water temperature,24.3,°C
-S04,2023-01-15,Salinity,32.1,PSU
-S04,2023-01-15,Larval density,142.6,ind/m³
-S04,2023-04-15,Water temperature,21.2,°C
-S04,2023-04-15,Salinity,28.7,PSU
-S04,2023-04-15,Larval density,100.4,ind/m³
-S04,2023-07-15,Water temperature,17.0,°C
-S04,2023-07-15,Salinity,22.7,PSU
-S04,2023-07-15,Larval density,30.3,ind/m³
-S04,2023-10-15,Water temperature,21.1,°C
-S04,2023-10-15,Salinity,28.8,PSU
-S04,2023-10-15,Larval density,66.0,ind/m³
-S04,2024-01-15,Water temperature,24.3,°C
-S04,2024-01-15,Salinity,31.9,PSU
-S04,2024-01-15,Larval density,148.8,ind/m³
-S04,2024-04-15,Water temperature,20.1,°C
-S04,2024-04-15,Salinity,28.1,PSU
-S04,2024-04-15,Larval density,98.0,ind/m³
-S04,2024-07-15,Water temperature,17.7,°C
-S04,2024-07-15,Salinity,23.2,PSU
-S04,2024-07-15,Larval density,39.7,ind/m³
-S04,2024-10-15,Water temperature,20.9,°C
-S04,2024-10-15,Salinity,27.9,PSU
-S04,2024-10-15,Larval density,100.8,ind/m³
-S04,2025-01-15,Water temperature,24.3,°C
-S04,2025-01-15,Salinity,32.8,PSU
-S04,2025-01-15,Larval density,165.8,ind/m³
-S04,2025-04-15,Water temperature,20.3,°C
-S04,2025-04-15,Salinity,28.7,PSU
-S04,2025-04-15,Larval density,85.9,ind/m³
-S04,2025-07-15,Water temperature,17.9,°C
-S04,2025-07-15,Salinity,23.5,PSU
-S04,2025-07-15,Larval density,35.0,ind/m³
-S04,2025-10-15,Water temperature,21.1,°C
-S04,2025-10-15,Salinity,26.9,PSU
-S04,2025-10-15,Larval density,75.7,ind/m³
-S05,2022-01-15,Water temperature,25.4,°C
-S05,2022-01-15,Salinity,36.8,PSU
-S05,2022-01-15,Larval density,184.8,ind/m³
-S05,2022-04-15,Water temperature,22.8,°C
-S05,2022-04-15,Salinity,30.8,PSU
-S05,2022-04-15,Larval density,113.4,ind/m³
-S05,2022-07-15,Water temperature,20.2,°C
-S05,2022-07-15,Salinity,25.5,PSU
-S05,2022-07-15,Larval density,68.6,ind/m³
-S05,2022-10-15,Water temperature,23.1,°C
-S05,2022-10-15,Salinity,31.9,PSU
-S05,2022-10-15,Larval density,121.5,ind/m³
-S05,2023-01-15,Water temperature,26.4,°C
-S05,2023-01-15,Salinity,34.8,PSU
-S05,2023-01-15,Larval density,177.1,ind/m³
-S05,2023-04-15,Water temperature,23.3,°C
-S05,2023-04-15,Salinity,32.8,PSU
-S05,2023-04-15,Larval density,124.4,ind/m³
-S05,2023-07-15,Water temperature,20.1,°C
-S05,2023-07-15,Salinity,27.0,PSU
-S05,2023-07-15,Larval density,84.1,ind/m³
-S05,2023-10-15,Water temperature,23.8,°C
-S05,2023-10-15,Salinity,31.8,PSU
-S05,2023-10-15,Larval density,124.4,ind/m³
-S05,2024-01-15,Water temperature,26.6,°C
-S05,2024-01-15,Salinity,34.8,PSU
-S05,2024-01-15,Larval density,179.5,ind/m³
-S05,2024-04-15,Water temperature,22.7,°C
-S05,2024-04-15,Salinity,31.3,PSU
-S05,2024-04-15,Larval density,127.4,ind/m³
-S05,2024-07-15,Water temperature,21.2,°C
-S05,2024-07-15,Salinity,26.9,PSU
-S05,2024-07-15,Larval density,67.8,ind/m³
-S05,2024-10-15,Water temperature,22.6,°C
-S05,2024-10-15,Salinity,32.4,PSU
-S05,2024-10-15,Larval density,125.2,ind/m³
-S05,2025-01-15,Water temperature,26.6,°C
-S05,2025-01-15,Salinity,35.7,PSU
-S05,2025-01-15,Larval density,185.2,ind/m³
-S05,2025-04-15,Water temperature,23.4,°C
-S05,2025-04-15,Salinity,31.6,PSU
-S05,2025-04-15,Larval density,134.6,ind/m³
-S05,2025-07-15,Water temperature,19.7,°C
-S05,2025-07-15,Salinity,26.4,PSU
-S05,2025-07-15,Larval density,69.9,ind/m³
-S05,2025-10-15,Water temperature,23.1,°C
-S05,2025-10-15,Salinity,32.3,PSU
-S05,2025-10-15,Larval density,124.6,ind/m³
-S06,2022-01-15,Water temperature,24.0,°C
-S06,2022-01-15,Salinity,34.0,PSU
-S06,2022-01-15,Larval density,146.5,ind/m³
-S06,2022-04-15,Water temperature,22.4,°C
-S06,2022-04-15,Salinity,28.9,PSU
-S06,2022-04-15,Larval density,107.6,ind/m³
-S06,2022-07-15,Water temperature,18.8,°C
-S06,2022-07-15,Salinity,24.8,PSU
-S06,2022-07-15,Larval density,47.8,ind/m³
-S06,2022-10-15,Water temperature,22.0,°C
-S06,2022-10-15,Salinity,31.1,PSU
-S06,2022-10-15,Larval density,108.1,ind/m³
-S06,2023-01-15,Water temperature,25.1,°C
-S06,2023-01-15,Salinity,35.5,PSU
-S06,2023-01-15,Larval density,161.1,ind/m³
-S06,2023-04-15,Water temperature,21.3,°C
-S06,2023-04-15,Salinity,29.4,PSU
-S06,2023-04-15,Larval density,116.6,ind/m³
-S06,2023-07-15,Water temperature,18.1,°C
-S06,2023-07-15,Salinity,24.3,PSU
-S06,2023-07-15,Larval density,61.0,ind/m³
-S06,2023-10-15,Water temperature,22.2,°C
-S06,2023-10-15,Salinity,29.8,PSU
-S06,2023-10-15,Larval density,114.3,ind/m³
-S06,2024-01-15,Water temperature,24.9,°C
-S06,2024-01-15,Salinity,33.9,PSU
-S06,2024-01-15,Larval density,149.8,ind/m³
-S06,2024-04-15,Water temperature,21.6,°C
-S06,2024-04-15,Salinity,30.5,PSU
-S06,2024-04-15,Larval density,103.0,ind/m³
-S06,2024-07-15,Water temperature,18.5,°C
-S06,2024-07-15,Salinity,24.2,PSU
-S06,2024-07-15,Larval density,40.1,ind/m³
-S06,2024-10-15,Water temperature,21.8,°C
-S06,2024-10-15,Salinity,28.9,PSU
-S06,2024-10-15,Larval density,110.7,ind/m³
-S06,2025-01-15,Water temperature,23.8,°C
-S06,2025-01-15,Salinity,35.0,PSU
-S06,2025-01-15,Larval density,157.4,ind/m³
-S06,2025-04-15,Water temperature,21.0,°C
-S06,2025-04-15,Salinity,30.3,PSU
-S06,2025-04-15,Larval density,105.4,ind/m³
-S06,2025-07-15,Water temperature,17.9,°C
-S06,2025-07-15,Salinity,24.1,PSU
-S06,2025-07-15,Larval density,55.1,ind/m³
-S06,2025-10-15,Water temperature,21.7,°C
-S06,2025-10-15,Salinity,30.4,PSU
-S06,2025-10-15,Larval density,113.9,ind/m³
+S01,2022-01-15,Species richness,25,species
+S01,2022-01-15,Functional richness,0.74,index
+S01,2022-01-15,Abundance,243,individuals/m²
+S01,2022-07-15,Species richness,21,species
+S01,2022-07-15,Functional richness,0.65,index
+S01,2022-07-15,Abundance,157,individuals/m²
+S01,2023-01-15,Species richness,26,species
+S01,2023-01-15,Functional richness,0.81,index
+S01,2023-01-15,Abundance,321,individuals/m²
+S01,2023-07-15,Species richness,25,species
+S01,2023-07-15,Functional richness,0.8,index
+S01,2023-07-15,Abundance,168,individuals/m²
+S01,2024-01-15,Species richness,30,species
+S01,2024-01-15,Functional richness,0.87,index
+S01,2024-01-15,Abundance,190,individuals/m²
+S01,2024-07-15,Species richness,29,species
+S01,2024-07-15,Functional richness,0.89,index
+S01,2024-07-15,Abundance,326,individuals/m²
+S01,2025-01-15,Species richness,28,species
+S01,2025-01-15,Functional richness,0.86,index
+S01,2025-01-15,Abundance,171,individuals/m²
+S01,2025-07-15,Species richness,23,species
+S01,2025-07-15,Functional richness,0.72,index
+S01,2025-07-15,Abundance,173,individuals/m²
+S02,2022-01-15,Species richness,28,species
+S02,2022-01-15,Functional richness,0.89,index
+S02,2022-01-15,Abundance,267,individuals/m²
+S02,2022-07-15,Species richness,22,species
+S02,2022-07-15,Functional richness,0.64,index
+S02,2022-07-15,Abundance,245,individuals/m²
+S02,2023-01-15,Species richness,23,species
+S02,2023-01-15,Functional richness,0.72,index
+S02,2023-01-15,Abundance,222,individuals/m²
+S02,2023-07-15,Species richness,20,species
+S02,2023-07-15,Functional richness,0.8,index
+S02,2023-07-15,Abundance,279,individuals/m²
+S02,2024-01-15,Species richness,27,species
+S02,2024-01-15,Functional richness,0.78,index
+S02,2024-01-15,Abundance,230,individuals/m²
+S02,2024-07-15,Species richness,21,species
+S02,2024-07-15,Functional richness,0.7,index
+S02,2024-07-15,Abundance,138,individuals/m²
+S02,2025-01-15,Species richness,26,species
+S02,2025-01-15,Functional richness,0.76,index
+S02,2025-01-15,Abundance,332,individuals/m²
+S02,2025-07-15,Species richness,17,species
+S02,2025-07-15,Functional richness,0.61,index
+S02,2025-07-15,Abundance,217,individuals/m²
+S03,2022-01-15,Species richness,24,species
+S03,2022-01-15,Functional richness,0.86,index
+S03,2022-01-15,Abundance,234,individuals/m²
+S03,2022-07-15,Species richness,20,species
+S03,2022-07-15,Functional richness,0.62,index
+S03,2022-07-15,Abundance,132,individuals/m²
+S03,2023-01-15,Species richness,20,species
+S03,2023-01-15,Functional richness,0.56,index
+S03,2023-01-15,Abundance,163,individuals/m²
+S03,2023-07-15,Species richness,19,species
+S03,2023-07-15,Functional richness,0.62,index
+S03,2023-07-15,Abundance,261,individuals/m²
+S03,2024-01-15,Species richness,23,species
+S03,2024-01-15,Functional richness,0.69,index
+S03,2024-01-15,Abundance,183,individuals/m²
+S03,2024-07-15,Species richness,18,species
+S03,2024-07-15,Functional richness,0.57,index
+S03,2024-07-15,Abundance,223,individuals/m²
+S03,2025-01-15,Species richness,24,species
+S03,2025-01-15,Functional richness,0.81,index
+S03,2025-01-15,Abundance,230,individuals/m²
+S03,2025-07-15,Species richness,19,species
+S03,2025-07-15,Functional richness,0.67,index
+S03,2025-07-15,Abundance,134,individuals/m²
+S04,2022-01-15,Species richness,25,species
+S04,2022-01-15,Functional richness,0.82,index
+S04,2022-01-15,Abundance,193,individuals/m²
+S04,2022-07-15,Species richness,17,species
+S04,2022-07-15,Functional richness,0.66,index
+S04,2022-07-15,Abundance,211,individuals/m²
+S04,2023-01-15,Species richness,22,species
+S04,2023-01-15,Functional richness,0.79,index
+S04,2023-01-15,Abundance,169,individuals/m²
+S04,2023-07-15,Species richness,15,species
+S04,2023-07-15,Functional richness,0.53,index
+S04,2023-07-15,Abundance,167,individuals/m²
+S04,2024-01-15,Species richness,28,species
+S04,2024-01-15,Functional richness,0.96,index
+S04,2024-01-15,Abundance,216,individuals/m²
+S04,2024-07-15,Species richness,18,species
+S04,2024-07-15,Functional richness,0.65,index
+S04,2024-07-15,Abundance,155,individuals/m²
+S04,2025-01-15,Species richness,23,species
+S04,2025-01-15,Functional richness,0.74,index
+S04,2025-01-15,Abundance,155,individuals/m²
+S04,2025-07-15,Species richness,17,species
+S04,2025-07-15,Functional richness,0.51,index
+S04,2025-07-15,Abundance,184,individuals/m²
+S05,2022-01-15,Species richness,15,species
+S05,2022-01-15,Functional richness,0.51,index
+S05,2022-01-15,Abundance,148,individuals/m²
+S05,2022-07-15,Species richness,11,species
+S05,2022-07-15,Functional richness,0.3,index
+S05,2022-07-15,Abundance,82,individuals/m²
+S05,2023-01-15,Species richness,22,species
+S05,2023-01-15,Functional richness,0.78,index
+S05,2023-01-15,Abundance,276,individuals/m²
+S05,2023-07-15,Species richness,15,species
+S05,2023-07-15,Functional richness,0.5,index
+S05,2023-07-15,Abundance,179,individuals/m²
+S05,2024-01-15,Species richness,21,species
+S05,2024-01-15,Functional richness,0.64,index
+S05,2024-01-15,Abundance,286,individuals/m²
+S05,2024-07-15,Species richness,17,species
+S05,2024-07-15,Functional richness,0.49,index
+S05,2024-07-15,Abundance,159,individuals/m²
+S05,2025-01-15,Species richness,20,species
+S05,2025-01-15,Functional richness,0.63,index
+S05,2025-01-15,Abundance,274,individuals/m²
+S05,2025-07-15,Species richness,15,species
+S05,2025-07-15,Functional richness,0.55,index
+S05,2025-07-15,Abundance,121,individuals/m²
+S06,2022-01-15,Species richness,18,species
+S06,2022-01-15,Functional richness,0.54,index
+S06,2022-01-15,Abundance,133,individuals/m²
+S06,2022-07-15,Species richness,14,species
+S06,2022-07-15,Functional richness,0.42,index
+S06,2022-07-15,Abundance,110,individuals/m²
+S06,2023-01-15,Species richness,16,species
+S06,2023-01-15,Functional richness,0.46,index
+S06,2023-01-15,Abundance,175,individuals/m²
+S06,2023-07-15,Species richness,13,species
+S06,2023-07-15,Functional richness,0.52,index
+S06,2023-07-15,Abundance,99,individuals/m²
+S06,2024-01-15,Species richness,21,species
+S06,2024-01-15,Functional richness,0.66,index
+S06,2024-01-15,Abundance,201,individuals/m²
+S06,2024-07-15,Species richness,15,species
+S06,2024-07-15,Functional richness,0.48,index
+S06,2024-07-15,Abundance,134,individuals/m²
+S06,2025-01-15,Species richness,18,species
+S06,2025-01-15,Functional richness,0.55,index
+S06,2025-01-15,Abundance,160,individuals/m²
+S06,2025-07-15,Species richness,19,species
+S06,2025-07-15,Functional richness,0.5,index
+S06,2025-07-15,Abundance,214,individuals/m²
+S07,2022-01-15,Species richness,16,species
+S07,2022-01-15,Functional richness,0.49,index
+S07,2022-01-15,Abundance,100,individuals/m²
+S07,2022-07-15,Species richness,16,species
+S07,2022-07-15,Functional richness,0.51,index
+S07,2022-07-15,Abundance,186,individuals/m²
+S07,2023-01-15,Species richness,17,species
+S07,2023-01-15,Functional richness,0.53,index
+S07,2023-01-15,Abundance,189,individuals/m²
+S07,2023-07-15,Species richness,8,species
+S07,2023-07-15,Functional richness,0.26,index
+S07,2023-07-15,Abundance,68,individuals/m²
+S07,2024-01-15,Species richness,17,species
+S07,2024-01-15,Functional richness,0.53,index
+S07,2024-01-15,Abundance,176,individuals/m²
+S07,2024-07-15,Species richness,11,species
+S07,2024-07-15,Functional richness,0.24,index
+S07,2024-07-15,Abundance,131,individuals/m²
+S07,2025-01-15,Species richness,16,species
+S07,2025-01-15,Functional richness,0.41,index
+S07,2025-01-15,Abundance,213,individuals/m²
+S07,2025-07-15,Species richness,10,species
+S07,2025-07-15,Functional richness,0.37,index
+S07,2025-07-15,Abundance,132,individuals/m²

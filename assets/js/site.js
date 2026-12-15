@@ -22,6 +22,10 @@ function esc(s) {
 }
 
 function fmtDate(iso) {
+  if (/^\d{4}-\d{2}$/.test(iso)) {
+    const m = new Date(iso + "-01T00:00:00");
+    return m.toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+  }
   const d = new Date(iso + "T00:00:00");
   return isNaN(d) ? iso : d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 }
@@ -33,12 +37,30 @@ function initials(name) {
 /* Photo frames: <figure class="ph" data-src="assets/img/x.jpg"><figcaption>…</figcaption></figure>
    The image is added only if the file exists, so empty frames show a colour field and caption. */
 function loadPhotos(root = document) {
-  root.querySelectorAll(".ph[data-src]:not([data-ready])").forEach(fig => {
-    fig.dataset.ready = "1";
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const addImage = fig => {
+    if (!fig.dataset.src) return;
     const img = new Image();
     img.alt = fig.dataset.alt || "";
     img.onload = () => { fig.prepend(img); fig.classList.add("has-img"); };
     img.src = fig.dataset.src;
+  };
+  root.querySelectorAll(".ph[data-src]:not([data-ready]), .ph[data-video]:not([data-ready])").forEach(fig => {
+    fig.dataset.ready = "1";
+    if (!fig.dataset.video) return addImage(fig);
+    // A short silent loop. It plays by itself unless the visitor has asked for reduced motion,
+    // in which case it waits for them to press play. If the video file is missing, the photo is used.
+    const v = document.createElement("video");
+    v.muted = true; v.loop = true; v.playsInline = true; v.preload = "metadata";
+    v.setAttribute("playsinline", ""); v.setAttribute("aria-label", fig.dataset.alt || "");
+    if (fig.dataset.src) v.poster = fig.dataset.src;
+    if (still) v.controls = true; else v.autoplay = true;
+    v.addEventListener("loadeddata", () => {
+      fig.prepend(v); fig.classList.add("has-img");
+      if (!still) v.play().catch(() => { v.controls = true; });
+    }, { once: true });
+    v.addEventListener("error", () => addImage(fig), { once: true });
+    v.src = fig.dataset.video;
   });
 }
 
@@ -106,6 +128,8 @@ async function renderPeople() {
             ${p.email ? `<a href="mailto:${esc(p.email)}">Email</a>` : ""}
             ${p.website ? `<a href="${esc(p.website)}" target="_blank" rel="noopener">Website</a>` : ""}
             ${p.scholar ? `<a href="${esc(p.scholar)}" target="_blank" rel="noopener">Google Scholar</a>` : ""}
+            ${p.researchgate ? `<a href="${esc(p.researchgate)}" target="_blank" rel="noopener">ResearchGate</a>` : ""}
+            ${p.orcid ? `<a href="${esc(p.orcid)}" target="_blank" rel="noopener">ORCID</a>` : ""}
           </div>
         </div>`).join("")}
     </div>`).join("");
@@ -132,11 +156,15 @@ async function renderPublications() {
     let out = "", lastYear = null;
     for (const p of list) {
       if (p.year !== lastYear) { out += `<h2 class="pub-year">${p.year}</h2>`; lastYear = p.year; }
+      const href = p.doi ? "https://doi.org/" + p.doi : p.url;
       out += `
-        <div class="pub">
-          <div class="title">${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</div>
-          <div class="meta">${esc(p.authors)}. <em>${esc(p.journal)}</em>${p.volume ? ` ${esc(p.volume)}` : ""}</div>
-          ${(p.tags || []).length ? `<div class="topics">${p.tags.map(esc).join(", ")}</div>` : ""}
+        <div class="pub${p.thumb ? " with-thumb" : ""}">
+          <div>
+            <div class="title">${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</div>
+            <div class="meta">${esc(p.authors)}. <em>${esc(p.journal)}</em>${p.volume ? ` ${esc(p.volume)}` : ""}${p.doi ? `. <a href="${esc(href)}" target="_blank" rel="noopener">doi:${esc(p.doi)}</a>` : ""}</div>
+            ${(p.tags || []).length ? `<div class="topics">${p.tags.map(esc).join(", ")}</div>` : ""}
+          </div>
+          ${p.thumb ? `<img class="thumb" src="${esc(p.thumb)}" alt="">` : ""}
         </div>`;
     }
     el.innerHTML = out;
@@ -146,6 +174,23 @@ async function renderPublications() {
   draw();
 }
 
+/* Research page: a few papers under each research area, matched by topic */
+async function renderThemePubs() {
+  const boxes = document.querySelectorAll(".theme-pubs[data-tags]");
+  if (!boxes.length) return;
+  const pubs = (await loadJSON("data/publications.json")).sort((a, b) => b.year - a.year);
+  boxes.forEach(box => {
+    const want = box.dataset.tags.split(",");
+    const list = pubs.filter(p => (p.tags || []).some(t => want.includes(t))).slice(0, 3);
+    if (!list.length) { box.remove(); return; }
+    box.innerHTML = `<h3>Selected papers</h3>` + list.map(p => {
+      const href = p.doi ? "https://doi.org/" + p.doi : p.url;
+      const t = href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title);
+      return `<p>${t} <span>${esc(p.journal)}, ${esc(p.year)}</span></p>`;
+    }).join("") + `<p><a href="publications.html">All publications</a></p>`;
+  });
+}
+
 /* Recent publications on the homepage */
 async function renderRecentPubs() {
   const el = document.getElementById("recent-pubs");
@@ -153,7 +198,7 @@ async function renderRecentPubs() {
   const pubs = (await loadJSON("data/publications.json")).sort((a, b) => b.year - a.year).slice(0, +(el.dataset.limit || 5));
   el.innerHTML = pubs.map(p => `
     <div class="pub">
-      <div class="title">${p.doi ? `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</div>
+      <div class="title">${(p.doi || p.url) ? `<a href="${p.doi ? "https://doi.org/" + esc(p.doi) : esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</div>
       <div class="meta">${esc(p.authors)} (${esc(p.year)}). <em>${esc(p.journal)}</em>${p.volume ? ` ${esc(p.volume)}` : ""}</div>
     </div>`).join("");
 }
@@ -164,14 +209,19 @@ async function renderNews() {
   if (!el) return;
   const limit = +(el.dataset.limit || 999);
   const news = (await loadJSON("data/news.json")).sort((a, b) => b.date.localeCompare(a.date)).slice(0, limit);
-  el.innerHTML = news.map(n => `
-    <article class="news-item">
+  el.innerHTML = news.map(n => {
+    const ext = n.link && /^https?:/.test(n.link) ? ' target="_blank" rel="noopener"' : "";
+    const thumb = n.thumb ? (n.link ? `<a class="thumb" href="${esc(n.link)}"${ext} tabindex="-1" aria-hidden="true"><img src="${esc(n.thumb)}" alt=""></a>` : `<span class="thumb"><img src="${esc(n.thumb)}" alt=""></span>`) : "";
+    return `
+    <article class="news-item${n.thumb ? " with-thumb" : ""}">
       <div><time datetime="${esc(n.date)}">${fmtDate(n.date)}</time><div class="kind">${esc(n.type)}</div></div>
       <div>
-        <h3>${n.link ? `<a href="${esc(n.link)}">${esc(n.title)}</a>` : esc(n.title)}</h3>
+        <h3>${n.link ? `<a href="${esc(n.link)}"${ext}>${esc(n.title)}</a>` : esc(n.title)}</h3>
         <p>${esc(n.text)}</p>
       </div>
-    </article>`).join("");
+      ${thumb}
+    </article>`;
+  }).join("");
 }
 
 /* ---------- Projects ---------- */
@@ -212,5 +262,6 @@ async function renderProjects() {
   renderPublications().catch(console.error);
   renderNews().catch(console.error);
   renderRecentPubs().catch(console.error);
+  renderThemePubs().catch(console.error);
   renderProjects().catch(console.error);
 })();

@@ -1,8 +1,9 @@
 {"type":"FeatureCollection","sample":true,"features":[
-{"type": "Feature", "geometry": {"type": "Point", "coordinates": [29.42, -31.7]}, "properties": {"id": "S01", "name": "Sample: Mngazana mangroves", "habitat": "Mangrove", "region": "Eastern Cape", "established": 2019, "depth_m": 3.8}},
-{"type": "Feature", "geometry": {"type": "Point", "coordinates": [31.03, -29.88]}, "properties": {"id": "S02", "name": "Sample: Durban Bayhead mangroves", "habitat": "Mangrove", "region": "KwaZulu-Natal", "established": 2019, "depth_m": 2.8}},
-{"type": "Feature", "geometry": {"type": "Point", "coordinates": [32.42, -28.38]}, "properties": {"id": "S03", "name": "Sample: St Lucia Estuary", "habitat": "Estuary", "region": "KwaZulu-Natal", "established": 2018, "depth_m": 3.4}},
-{"type": "Feature", "geometry": {"type": "Point", "coordinates": [32.87, -26.95]}, "properties": {"id": "S04", "name": "Sample: Kosi Bay mangroves", "habitat": "Mangrove", "region": "KwaZulu-Natal", "established": 2018, "depth_m": 1.8}},
-{"type": "Feature", "geometry": {"type": "Point", "coordinates": [18.15, -32.77]}, "properties": {"id": "S05", "name": "Sample: Berg River Estuary", "habitat": "Estuary", "region": "Western Cape", "established": 2018, "depth_m": 3.7}},
-{"type": "Feature", "geometry": {"type": "Point", "coordinates": [23.05, -34.05]}, "properties": {"id": "S06", "name": "Sample: Knysna Estuary seagrass", "habitat": "Seagrass", "region": "Western Cape", "established": 2018, "depth_m": 0.6}}
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [32.87, -26.95]}, "properties": {"id": "S01", "name": "Sample: Kosi Bay", "habitat": "Mangrove", "region": "KwaZulu-Natal"}},
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [32.05, -28.83]}, "properties": {"id": "S02", "name": "Sample: Mhlathuze Estuary", "habitat": "Mangrove", "region": "KwaZulu-Natal"}},
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [32.42, -28.38]}, "properties": {"id": "S03", "name": "Sample: St Lucia Estuary", "habitat": "Mangrove", "region": "KwaZulu-Natal"}},
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [31.03, -29.88]}, "properties": {"id": "S04", "name": "Sample: Durban Bayhead", "habitat": "Mangrove", "region": "KwaZulu-Natal"}},
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [29.42, -31.7]}, "properties": {"id": "S05", "name": "Sample: Mngazana Estuary", "habitat": "Mangrove", "region": "Eastern Cape"}},
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [29.18, -31.95]}, "properties": {"id": "S06", "name": "Sample: Mtata Estuary", "habitat": "Mangrove", "region": "Eastern Cape"}},
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [27.95, -32.98]}, "properties": {"id": "S07", "name": "Sample: Nahoon Estuary", "habitat": "Mangrove", "region": "Eastern Cape"}}
 ]}

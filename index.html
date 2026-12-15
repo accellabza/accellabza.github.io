@@ -16,7 +16,7 @@
 
   <section class="hero">
     <figure class="ph" data-src="assets/img/hero.jpg" data-alt="A muddy estuary winding through mangrove forest between green hills under a cloudy sky">
-      <figcaption>Mangrove-lined estuary at low tide</figcaption>
+      <figcaption>Mngazana Estuary, Eastern Cape. Photo: Lyle Vorsatz</figcaption>
     </figure>
     <div class="hero-text wrap">
       <h1>ACCEL</h1>
@@ -28,37 +28,44 @@
     <div class="wrap intro">
       <div>
         <p class="lead">Most animals in an estuary begin life as larvae drifting in the plankton. Whether they survive the trip, and where they settle, shapes the populations, communities and ecosystems that follow.</p>
-        <p>ACCEL, short for Anthropogenic Coastal Change and the Ecology of Larvae, follows that chain. We run experiments on larvae, sample estuaries and mangrove forests along the South African coast, and keep long-term records of how these systems are changing. We share our data openly and train students in field, lab and data work.</p>
+        <p>ACCEL, short for Anthropogenic Coastal Change and the Ecology of Larvae, follows that chain. We use field surveys, experiments and 3D imaging to study how pollution, habitat degradation and climate change affect adult and larval invertebrates and fish, and how those changes play out across whole ecosystems. We share our data openly and train students in field, lab and data work.</p>
       </div>
       <dl class="facts">
         <dt>Led by</dt><dd id="director"></dd>
         <dt>Based at</dt><dd data-lab="institution"></dd>
-        <dt>Working in</dt><dd>Estuaries and mangrove forests of South Africa</dd>
+        <dt>Working in</dt><dd>Mangroves, estuaries, mudflats and kelp forests</dd>
         <dt>Contact</dt><dd><a href="mailto:" id="lab-email"></a></dd>
       </dl>
     </div>
 
     <div class="wrap mosaic">
       <div class="theme">
-        <figure class="ph water" data-src="assets/img/larva.jpg" data-alt="Crab larva under the microscope">
-          <figcaption>Crab zoea under the microscope</figcaption>
+        <figure class="ph water" data-video="assets/img/complexity.mp4" data-src="assets/img/complexity-wide.jpg" data-alt="3D model of a kelp holdfast, showing its dense tangle of root-like haptera">
+          <figcaption>3D model of a kelp holdfast</figcaption>
         </figure>
-        <h3><a href="research.html#larvae">Testing how larvae cope with heat and salinity</a></h3>
-        <p>Experiments on the early life stages of estuarine crabs and fish, and what they tell us about survival on a warming coast.</p>
+        <h3><a href="research.html#complexity">Habitat complexity and biodiversity</a></h3>
+        <p>How the three-dimensional structure of kelp, mangrove roots and other sub- and intertidal plants shapes the animals living among them, and what that means for how ecosystems work.</p>
       </div>
       <div class="theme">
-        <figure class="ph" data-src="assets/img/mangroves.jpg" data-alt="Mangrove prop roots">
-          <figcaption>Prop roots of Rhizophora mucronata</figcaption>
+        <figure class="ph" data-src="assets/img/climate.jpg" data-alt="A crab inside a clear respirometry chamber in the lab">
+          <figcaption>Measuring a crab's oxygen use in a respirometry chamber</figcaption>
         </figure>
-        <h3><a href="research.html#mangroves">Tracking what mangrove loss means for coastal animals</a></h3>
-        <p>Harvesting, habitat loss and restoration, and how each changes the communities living among the roots.</p>
+        <h3><a href="research.html#climate">Climate change, intertidal animals and their larvae</a></h3>
+        <p>Which crabs and other shore animals, and their larvae, can cope with rising temperatures, and why some are more vulnerable than others.</p>
       </div>
       <div class="theme">
-        <figure class="ph mud" data-src="assets/img/fieldwork.jpg" data-alt="Plankton net being hauled from an estuary">
-          <figcaption>Night plankton tow in the estuary channel</figcaption>
+        <figure class="ph mud" data-src="assets/img/plastics.jpg" data-alt="A mangrove crab among roots and mud beside a piece of plastic film">
+          <figcaption>A mangrove crab beside plastic debris</figcaption>
         </figure>
-        <h3><a href="research.html#estuaries">Keeping long-term records of estuary change</a></h3>
-        <p>Regular sampling of temperature, salinity and larval supply across our sites, shared openly.</p>
+        <h3><a href="research.html#plastics">Plastics and marine life</a></h3>
+        <p>How eating plastic affects animals' energy budgets, and how animal behaviour turns habitats such as mangroves into sinks for plastic.</p>
+      </div>
+      <div class="theme">
+        <figure class="ph mud" data-src="assets/img/bioinvasions.jpg" data-alt="A European shore crab among rocks and shells in a rock pool, beside a smaller native crab">
+          <figcaption>The European shore crab, <em>Carcinus maenas</em></figcaption>
+        </figure>
+        <h3><a href="research.html#bioinvasions">Bioinvasions</a></h3>
+        <p>How invasive species such as the European shore crab, <em>Carcinus maenas</em>, spread along our coasts and what they mean for native shore communities.</p>
       </div>
     </div>
 
@@ -74,12 +81,12 @@
 
 
     <section class="data-band">
-      <figure class="ph water" data-src="assets/img/sampling.jpg" data-alt="Water quality probe lowered into an estuary">
-        <figcaption>Logging salinity and temperature at a monitoring site</figcaption>
+      <figure class="ph water" data-src="assets/img/sampling.jpg" data-alt="A large mud crab with raised claws on a muddy mangrove flat among succulent plants">
+        <figcaption>A mud crab recorded during a mangrove survey</figcaption>
       </figure>
       <div class="copy">
-        <h2>Our monitoring data</h2>
-        <p>See every monitoring site on a map, look at temperature, salinity and larval density over time, and download the measurements for your own work.</p>
+        <h2>Mangrove taxonomic and functional biodiversity in South Africa</h2>
+        <p>See our survey sites in South Africa's mangrove forests on a map, compare how many species each site supports and how varied their ecological roles are, and download the data for your own work.</p>
         <a class="button" href="data.html">Open the data explorer</a>
       </div>
     </section>
@@ -114,7 +121,7 @@
     fetch("data/lab.json").then(r => r.json()).then(l => {
       const a = document.getElementById("lab-email"); a.href = "mailto:" + l.email; a.textContent = l.email;
       const d = l.director || {}, links = [["Google Scholar", d.scholar], ["ORCID", d.orcid], ["ResearchGate", d.researchgate]].filter(x => x[1]);
-      document.getElementById("director").innerHTML = (d.name || "") +
+      document.getElementById("director").innerHTML = (d.name || "") + (d.title ? ", " + d.title : "") +
         (links.length ? "<br>" + links.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(", ") : "");
     });
   </script>

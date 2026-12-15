@@ -1,0 +1,27 @@
+{
+  "shortName": "ACCEL",
+  "fullName": "Anthropogenic Coastal Change and Ecology of Larvae Lab",
+  "institution": "University of Cape Town",
+  "address": "Rondebosch, Cape Town, South Africa",
+  "email": "accel-lab@example.edu",
+  "dataLicense": "CC BY 4.0",
+  "acknowledgement": "Replace with a land or country acknowledgement for the place where the lab works, or delete this text to hide it.",
+  "socials": {
+    "bluesky": "",
+    "x": "",
+    "linkedin": "",
+    "github": "",
+    "scholar": "",
+    "orcid": "",
+    "researchgate": ""
+  },
+  "photoCredits": "",
+  "question": "How does a changing coast reach its smallest animals, and what happens next?",
+  "director": {
+    "name": "Principal Investigator",
+    "title": "Lab director",
+    "scholar": "",
+    "orcid": "",
+    "researchgate": ""
+  }
+}

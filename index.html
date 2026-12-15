@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ACCEL Lab, University of Cape Town</title>
+  <meta name="claude:search" content="Website for a coastal ecology research lab studying larvae, estuaries and mangroves. Visitors read about the research, team, publications and open student projects, and explore monitoring sites on an interactive map with time-series charts. Photo-led design on a white page with large type.">
+  <meta name="description" content="The ACCEL lab at the University of Cape Town studies how global change affects estuaries and mangroves, from larvae and populations to whole ecosystems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="has-hero home">
+  <div id="site-header"></div>
+
+  <section class="hero">
+    <figure class="ph" data-src="assets/img/hero.jpg" data-alt="Mangrove forest at low tide">
+      <figcaption>Mangrove fringe at low tide, Mngazana Estuary</figcaption>
+    </figure>
+    <div class="hero-text wrap">
+      <h1>ACCEL</h1>
+      <p data-lab="question"></p>
+    </div>
+  </section>
+
+  <main>
+    <div class="wrap intro">
+      <div>
+        <p class="lead">Most animals in an estuary begin life as larvae drifting in the plankton. Whether they survive the trip, and where they settle, shapes the populations, communities and ecosystems that follow.</p>
+        <p>The Anthropogenic Coastal Change and Ecology of Larvae lab follows that chain. We run experiments on larvae, sample estuaries and mangrove forests along the South African coast, and keep long-term records of how these systems are changing. We share our data openly and train students in field, lab and data work.</p>
+      </div>
+      <dl class="facts">
+        <dt>Led by</dt><dd id="director"></dd>
+        <dt>Based at</dt><dd data-lab="institution"></dd>
+        <dt>Working in</dt><dd>Estuaries and mangrove forests of South Africa</dd>
+        <dt>Contact</dt><dd><a href="mailto:" id="lab-email"></a></dd>
+      </dl>
+    </div>
+
+    <div class="wrap mosaic">
+      <div class="theme">
+        <figure class="ph water" data-src="assets/img/larva.jpg" data-alt="Crab larva under the microscope">
+          <figcaption>Crab zoea under the microscope</figcaption>
+        </figure>
+        <h3><a href="research.html#larvae">Testing how larvae cope with heat and salinity</a></h3>
+        <p>Experiments on the early life stages of estuarine crabs and fish, and what they tell us about survival on a warming coast.</p>
+      </div>
+      <div class="theme">
+        <figure class="ph" data-src="assets/img/mangroves.jpg" data-alt="Mangrove prop roots">
+          <figcaption>Prop roots of Rhizophora mucronata</figcaption>
+        </figure>
+        <h3><a href="research.html#mangroves">Tracking what mangrove loss means for coastal animals</a></h3>
+        <p>Harvesting, habitat loss and restoration, and how each changes the communities living among the roots.</p>
+      </div>
+      <div class="theme">
+        <figure class="ph mud" data-src="assets/img/fieldwork.jpg" data-alt="Plankton net being hauled from an estuary">
+          <figcaption>Night plankton tow in the estuary channel</figcaption>
+        </figure>
+        <h3><a href="research.html#estuaries">Keeping long-term records of estuary change</a></h3>
+        <p>Regular sampling of temperature, salinity and larval supply across our sites, shared openly.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>News</h2>
+          <a href="publications.html">All publications</a>
+        </div>
+        <div id="news" data-limit="4"></div>
+      </div>
+    </section>
+
+
+    <section class="data-band">
+      <figure class="ph water" data-src="assets/img/sampling.jpg" data-alt="Water quality probe lowered into an estuary">
+        <figcaption>Logging salinity and temperature at a monitoring site</figcaption>
+      </figure>
+      <div class="copy">
+        <h2>Our monitoring data</h2>
+        <p>See every monitoring site on a map, look at temperature, salinity and larval density over time, and download the measurements for your own work.</p>
+        <a class="button" href="data.html">Open the data explorer</a>
+      </div>
+    </section>
+
+    <section class="section" style="border-top:0">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Open projects</h2>
+          <a href="join.html">How to join the lab</a>
+        </div>
+        <div id="projects"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap values">
+        <div id="ack">
+          <h3>Acknowledgement</h3>
+          <p data-lab="acknowledgement"></p>
+        </div>
+        <div>
+          <h3>Who we want in the lab</h3>
+          <p>Good science needs people with different backgrounds and ways of seeing a coastline. We want everyone in the lab to feel welcome, whatever their identity or career stage. We plan fieldwork so it is safe and accessible, and we value the knowledge of communities who live and work on these estuaries.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/site.js"></script>
+  <script>
+    fetch("data/lab.json").then(r => r.json()).then(l => {
+      const a = document.getElementById("lab-email"); a.href = "mailto:" + l.email; a.textContent = l.email;
+      const d = l.director || {}, links = [["Google Scholar", d.scholar], ["ORCID", d.orcid], ["ResearchGate", d.researchgate]].filter(x => x[1]);
+      document.getElementById("director").innerHTML = (d.name || "") +
+        (links.length ? "<br>" + links.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join(", ") : "");
+    });
+  </script>
+</body>
+</html>

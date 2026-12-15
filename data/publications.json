@@ -1,0 +1,29 @@
+[
+  {
+    "year": 2026,
+    "title": "Example title: Warming alters larval supply to mangrove-fringed estuaries",
+    "authors": "Author A, Author B, PI Name",
+    "journal": "Journal Name",
+    "volume": "12(3): 100–115",
+    "doi": "",
+    "tags": ["Larvae", "Climate change", "Mangroves"]
+  },
+  {
+    "year": 2025,
+    "title": "Example title: Salinity gradients structure recruitment in tropical estuaries",
+    "authors": "Author C, PI Name",
+    "journal": "Journal Name",
+    "volume": "",
+    "doi": "",
+    "tags": ["Estuaries", "Recruitment"]
+  },
+  {
+    "year": 2024,
+    "title": "Example title: Mangrove loss and population-to-ecosystem consequences for coastal fauna",
+    "authors": "PI Name, Author D",
+    "journal": "Journal Name",
+    "volume": "",
+    "doi": "",
+    "tags": ["Mangroves", "Ecosystems"]
+  }
+]

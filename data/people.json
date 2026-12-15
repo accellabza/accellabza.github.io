@@ -1,0 +1,43 @@
+[
+  {
+    "name": "Principal Investigator",
+    "role": "Lab Director",
+    "group": "Principal Investigator",
+    "bio": "Replace with a short bio: research interests in larval ecology, estuaries and mangrove responses to global change.",
+    "email": "pi@example.edu",
+    "website": "",
+    "scholar": "",
+    "photo": ""
+  },
+  {
+    "name": "Postdoc Name",
+    "role": "Postdoctoral Researcher",
+    "group": "Researchers",
+    "bio": "Larval dispersal and connectivity across estuarine gradients.",
+    "email": "",
+    "photo": ""
+  },
+  {
+    "name": "PhD Student Name",
+    "role": "PhD Candidate",
+    "group": "Graduate Students",
+    "bio": "Thermal tolerance of mangrove crab larvae under warming scenarios.",
+    "email": "",
+    "photo": ""
+  },
+  {
+    "name": "MSc Student Name",
+    "role": "MSc Student",
+    "group": "Graduate Students",
+    "bio": "Salinity variability and recruitment in mangrove-fringed estuaries.",
+    "email": "",
+    "photo": ""
+  },
+  {
+    "name": "Alumni Name",
+    "role": "Former MSc Student — now at Agency X",
+    "group": "Alumni",
+    "bio": "",
+    "photo": ""
+  }
+]

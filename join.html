@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join us, ACCEL Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <figure class="ph page-banner mud" data-src="assets/img/team-field.jpg" data-alt="Lab members sampling in an estuary">
+    <figcaption>The team sampling in the field</figcaption>
+  </figure>
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Join us</h1>
+      <p>We welcome students and researchers who want to understand how coastal ecosystems respond to change. If none of the projects below fit, email us about your own ideas.</p>
+    </div>
+
+    <h2>Open projects</h2>
+    <div id="projects"></div>
+
+    <section class="section" style="margin-top:72px">
+      <h2>How to get in touch</h2>
+      <div class="routes" style="margin-top:28px">
+        <div>
+          <h3>Honours and Masters</h3>
+          <p>Send a short note about your interests, your academic transcript and when you could start. Projects can be field, lab or data based.</p>
+        </div>
+        <div>
+          <h3>PhD</h3>
+          <p>Send a CV, transcripts, a one-page statement of your research interests and the names of two referees. We can help with scholarship applications.</p>
+        </div>
+        <div>
+          <h3>Postdocs and visitors</h3>
+          <p>We are open to fellowship applications and research visits. Get in touch early so we can plan the application together.</p>
+        </div>
+      </div>
+      <p style="margin-top:32px">Email <a href="mailto:" id="join-email"></a></p>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/site.js"></script>
+  <script>
+    fetch("data/lab.json").then(r => r.json()).then(l => {
+      const a = document.getElementById("join-email"); a.href = "mailto:" + l.email; a.textContent = l.email;
+    });
+  </script>
+</body>
+</html>

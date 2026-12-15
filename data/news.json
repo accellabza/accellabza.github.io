@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2026-12-01",
+    "type": "Opportunity",
+    "title": "PhD position: larval thermal tolerance in mangrove estuaries",
+    "text": "We are recruiting a PhD student to study how warming affects crab and fish larvae in mangrove-fringed estuaries. See Join us for details.",
+    "link": "join.html"
+  },
+  {
+    "date": "2026-11-12",
+    "type": "Publication",
+    "title": "New paper on warming and larval supply",
+    "text": "Our latest study shows how warmer water changes the timing and size of larval supply to mangrove estuaries.",
+    "link": "publications.html"
+  },
+  {
+    "date": "2026-10-20",
+    "type": "Data",
+    "title": "Monitoring data now online",
+    "text": "Temperature, salinity and larval density from our long-term estuary sites can now be explored and downloaded.",
+    "link": "data.html"
+  },
+  {
+    "date": "2026-09-05",
+    "type": "Fieldwork",
+    "title": "Spring sampling season underway",
+    "text": "The team is back in the field for night plankton tows across our estuary transects.",
+    "link": ""
+  },
+  {
+    "date": "2026-08-14",
+    "type": "Media",
+    "title": "ACCEL in the news",
+    "text": "Our work on mangrove loss and coastal fauna was featured in a local news story.",
+    "link": ""
+  }
+]

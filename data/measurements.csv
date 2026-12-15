@@ -1,0 +1,289 @@
+site_id,date,variable,value,unit
+S01,2022-01-15,Water temperature,24.9,°C
+S01,2022-01-15,Salinity,35.0,PSU
+S01,2022-01-15,Larval density,164.5,ind/m³
+S01,2022-04-15,Water temperature,21.7,°C
+S01,2022-04-15,Salinity,28.9,PSU
+S01,2022-04-15,Larval density,102.4,ind/m³
+S01,2022-07-15,Water temperature,18.3,°C
+S01,2022-07-15,Salinity,24.1,PSU
+S01,2022-07-15,Larval density,42.4,ind/m³
+S01,2022-10-15,Water temperature,21.5,°C
+S01,2022-10-15,Salinity,29.8,PSU
+S01,2022-10-15,Larval density,105.0,ind/m³
+S01,2023-01-15,Water temperature,24.6,°C
+S01,2023-01-15,Salinity,33.8,PSU
+S01,2023-01-15,Larval density,157.3,ind/m³
+S01,2023-04-15,Water temperature,22.1,°C
+S01,2023-04-15,Salinity,30.1,PSU
+S01,2023-04-15,Larval density,96.8,ind/m³
+S01,2023-07-15,Water temperature,17.5,°C
+S01,2023-07-15,Salinity,25.4,PSU
+S01,2023-07-15,Larval density,60.9,ind/m³
+S01,2023-10-15,Water temperature,21.7,°C
+S01,2023-10-15,Salinity,29.0,PSU
+S01,2023-10-15,Larval density,104.8,ind/m³
+S01,2024-01-15,Water temperature,24.8,°C
+S01,2024-01-15,Salinity,34.6,PSU
+S01,2024-01-15,Larval density,157.4,ind/m³
+S01,2024-04-15,Water temperature,21.2,°C
+S01,2024-04-15,Salinity,28.2,PSU
+S01,2024-04-15,Larval density,94.5,ind/m³
+S01,2024-07-15,Water temperature,18.1,°C
+S01,2024-07-15,Salinity,24.8,PSU
+S01,2024-07-15,Larval density,48.0,ind/m³
+S01,2024-10-15,Water temperature,21.5,°C
+S01,2024-10-15,Salinity,29.4,PSU
+S01,2024-10-15,Larval density,112.3,ind/m³
+S01,2025-01-15,Water temperature,24.1,°C
+S01,2025-01-15,Salinity,34.4,PSU
+S01,2025-01-15,Larval density,147.5,ind/m³
+S01,2025-04-15,Water temperature,21.2,°C
+S01,2025-04-15,Salinity,28.7,PSU
+S01,2025-04-15,Larval density,114.3,ind/m³
+S01,2025-07-15,Water temperature,18.4,°C
+S01,2025-07-15,Salinity,23.6,PSU
+S01,2025-07-15,Larval density,36.3,ind/m³
+S01,2025-10-15,Water temperature,21.2,°C
+S01,2025-10-15,Salinity,30.0,PSU
+S01,2025-10-15,Larval density,90.9,ind/m³
+S02,2022-01-15,Water temperature,24.6,°C
+S02,2022-01-15,Salinity,33.9,PSU
+S02,2022-01-15,Larval density,141.3,ind/m³
+S02,2022-04-15,Water temperature,21.7,°C
+S02,2022-04-15,Salinity,29.4,PSU
+S02,2022-04-15,Larval density,106.1,ind/m³
+S02,2022-07-15,Water temperature,19.0,°C
+S02,2022-07-15,Salinity,24.2,PSU
+S02,2022-07-15,Larval density,44.3,ind/m³
+S02,2022-10-15,Water temperature,20.8,°C
+S02,2022-10-15,Salinity,29.4,PSU
+S02,2022-10-15,Larval density,93.3,ind/m³
+S02,2023-01-15,Water temperature,24.2,°C
+S02,2023-01-15,Salinity,33.0,PSU
+S02,2023-01-15,Larval density,145.4,ind/m³
+S02,2023-04-15,Water temperature,21.1,°C
+S02,2023-04-15,Salinity,29.9,PSU
+S02,2023-04-15,Larval density,81.6,ind/m³
+S02,2023-07-15,Water temperature,17.7,°C
+S02,2023-07-15,Salinity,24.1,PSU
+S02,2023-07-15,Larval density,55.2,ind/m³
+S02,2023-10-15,Water temperature,21.6,°C
+S02,2023-10-15,Salinity,27.5,PSU
+S02,2023-10-15,Larval density,77.6,ind/m³
+S02,2024-01-15,Water temperature,24.5,°C
+S02,2024-01-15,Salinity,33.4,PSU
+S02,2024-01-15,Larval density,144.1,ind/m³
+S02,2024-04-15,Water temperature,21.8,°C
+S02,2024-04-15,Salinity,29.8,PSU
+S02,2024-04-15,Larval density,99.6,ind/m³
+S02,2024-07-15,Water temperature,18.5,°C
+S02,2024-07-15,Salinity,24.3,PSU
+S02,2024-07-15,Larval density,56.5,ind/m³
+S02,2024-10-15,Water temperature,21.6,°C
+S02,2024-10-15,Salinity,29.3,PSU
+S02,2024-10-15,Larval density,102.9,ind/m³
+S02,2025-01-15,Water temperature,23.7,°C
+S02,2025-01-15,Salinity,34.9,PSU
+S02,2025-01-15,Larval density,161.2,ind/m³
+S02,2025-04-15,Water temperature,21.6,°C
+S02,2025-04-15,Salinity,27.5,PSU
+S02,2025-04-15,Larval density,93.1,ind/m³
+S02,2025-07-15,Water temperature,18.7,°C
+S02,2025-07-15,Salinity,22.6,PSU
+S02,2025-07-15,Larval density,41.8,ind/m³
+S02,2025-10-15,Water temperature,21.8,°C
+S02,2025-10-15,Salinity,28.0,PSU
+S02,2025-10-15,Larval density,111.6,ind/m³
+S03,2022-01-15,Water temperature,26.5,°C
+S03,2022-01-15,Salinity,37.7,PSU
+S03,2022-01-15,Larval density,190.9,ind/m³
+S03,2022-04-15,Water temperature,23.7,°C
+S03,2022-04-15,Salinity,31.3,PSU
+S03,2022-04-15,Larval density,136.2,ind/m³
+S03,2022-07-15,Water temperature,20.4,°C
+S03,2022-07-15,Salinity,27.4,PSU
+S03,2022-07-15,Larval density,73.3,ind/m³
+S03,2022-10-15,Water temperature,23.6,°C
+S03,2022-10-15,Salinity,30.6,PSU
+S03,2022-10-15,Larval density,126.9,ind/m³
+S03,2023-01-15,Water temperature,26.2,°C
+S03,2023-01-15,Salinity,36.4,PSU
+S03,2023-01-15,Larval density,181.0,ind/m³
+S03,2023-04-15,Water temperature,22.9,°C
+S03,2023-04-15,Salinity,33.8,PSU
+S03,2023-04-15,Larval density,141.1,ind/m³
+S03,2023-07-15,Water temperature,20.5,°C
+S03,2023-07-15,Salinity,25.8,PSU
+S03,2023-07-15,Larval density,82.6,ind/m³
+S03,2023-10-15,Water temperature,22.9,°C
+S03,2023-10-15,Salinity,32.0,PSU
+S03,2023-10-15,Larval density,137.5,ind/m³
+S03,2024-01-15,Water temperature,26.3,°C
+S03,2024-01-15,Salinity,37.1,PSU
+S03,2024-01-15,Larval density,195.3,ind/m³
+S03,2024-04-15,Water temperature,23.5,°C
+S03,2024-04-15,Salinity,32.6,PSU
+S03,2024-04-15,Larval density,141.6,ind/m³
+S03,2024-07-15,Water temperature,20.4,°C
+S03,2024-07-15,Salinity,27.3,PSU
+S03,2024-07-15,Larval density,82.4,ind/m³
+S03,2024-10-15,Water temperature,23.5,°C
+S03,2024-10-15,Salinity,32.2,PSU
+S03,2024-10-15,Larval density,136.6,ind/m³
+S03,2025-01-15,Water temperature,26.8,°C
+S03,2025-01-15,Salinity,36.6,PSU
+S03,2025-01-15,Larval density,193.9,ind/m³
+S03,2025-04-15,Water temperature,23.6,°C
+S03,2025-04-15,Salinity,31.9,PSU
+S03,2025-04-15,Larval density,141.6,ind/m³
+S03,2025-07-15,Water temperature,21.0,°C
+S03,2025-07-15,Salinity,28.3,PSU
+S03,2025-07-15,Larval density,89.4,ind/m³
+S03,2025-10-15,Water temperature,23.4,°C
+S03,2025-10-15,Salinity,32.0,PSU
+S03,2025-10-15,Larval density,135.5,ind/m³
+S04,2022-01-15,Water temperature,23.6,°C
+S04,2022-01-15,Salinity,33.5,PSU
+S04,2022-01-15,Larval density,145.4,ind/m³
+S04,2022-04-15,Water temperature,20.6,°C
+S04,2022-04-15,Salinity,29.8,PSU
+S04,2022-04-15,Larval density,91.1,ind/m³
+S04,2022-07-15,Water temperature,17.6,°C
+S04,2022-07-15,Salinity,22.9,PSU
+S04,2022-07-15,Larval density,31.3,ind/m³
+S04,2022-10-15,Water temperature,20.8,°C
+S04,2022-10-15,Salinity,26.0,PSU
+S04,2022-10-15,Larval density,84.1,ind/m³
+S04,2023-01-15,Water temperature,24.3,°C
+S04,2023-01-15,Salinity,32.1,PSU
+S04,2023-01-15,Larval density,142.6,ind/m³
+S04,2023-04-15,Water temperature,21.2,°C
+S04,2023-04-15,Salinity,28.7,PSU
+S04,2023-04-15,Larval density,100.4,ind/m³
+S04,2023-07-15,Water temperature,17.0,°C
+S04,2023-07-15,Salinity,22.7,PSU
+S04,2023-07-15,Larval density,30.3,ind/m³
+S04,2023-10-15,Water temperature,21.1,°C
+S04,2023-10-15,Salinity,28.8,PSU
+S04,2023-10-15,Larval density,66.0,ind/m³
+S04,2024-01-15,Water temperature,24.3,°C
+S04,2024-01-15,Salinity,31.9,PSU
+S04,2024-01-15,Larval density,148.8,ind/m³
+S04,2024-04-15,Water temperature,20.1,°C
+S04,2024-04-15,Salinity,28.1,PSU
+S04,2024-04-15,Larval density,98.0,ind/m³
+S04,2024-07-15,Water temperature,17.7,°C
+S04,2024-07-15,Salinity,23.2,PSU
+S04,2024-07-15,Larval density,39.7,ind/m³
+S04,2024-10-15,Water temperature,20.9,°C
+S04,2024-10-15,Salinity,27.9,PSU
+S04,2024-10-15,Larval density,100.8,ind/m³
+S04,2025-01-15,Water temperature,24.3,°C
+S04,2025-01-15,Salinity,32.8,PSU
+S04,2025-01-15,Larval density,165.8,ind/m³
+S04,2025-04-15,Water temperature,20.3,°C
+S04,2025-04-15,Salinity,28.7,PSU
+S04,2025-04-15,Larval density,85.9,ind/m³
+S04,2025-07-15,Water temperature,17.9,°C
+S04,2025-07-15,Salinity,23.5,PSU
+S04,2025-07-15,Larval density,35.0,ind/m³
+S04,2025-10-15,Water temperature,21.1,°C
+S04,2025-10-15,Salinity,26.9,PSU
+S04,2025-10-15,Larval density,75.7,ind/m³
+S05,2022-01-15,Water temperature,25.4,°C
+S05,2022-01-15,Salinity,36.8,PSU
+S05,2022-01-15,Larval density,184.8,ind/m³
+S05,2022-04-15,Water temperature,22.8,°C
+S05,2022-04-15,Salinity,30.8,PSU
+S05,2022-04-15,Larval density,113.4,ind/m³
+S05,2022-07-15,Water temperature,20.2,°C
+S05,2022-07-15,Salinity,25.5,PSU
+S05,2022-07-15,Larval density,68.6,ind/m³
+S05,2022-10-15,Water temperature,23.1,°C
+S05,2022-10-15,Salinity,31.9,PSU
+S05,2022-10-15,Larval density,121.5,ind/m³
+S05,2023-01-15,Water temperature,26.4,°C
+S05,2023-01-15,Salinity,34.8,PSU
+S05,2023-01-15,Larval density,177.1,ind/m³
+S05,2023-04-15,Water temperature,23.3,°C
+S05,2023-04-15,Salinity,32.8,PSU
+S05,2023-04-15,Larval density,124.4,ind/m³
+S05,2023-07-15,Water temperature,20.1,°C
+S05,2023-07-15,Salinity,27.0,PSU
+S05,2023-07-15,Larval density,84.1,ind/m³
+S05,2023-10-15,Water temperature,23.8,°C
+S05,2023-10-15,Salinity,31.8,PSU
+S05,2023-10-15,Larval density,124.4,ind/m³
+S05,2024-01-15,Water temperature,26.6,°C
+S05,2024-01-15,Salinity,34.8,PSU
+S05,2024-01-15,Larval density,179.5,ind/m³
+S05,2024-04-15,Water temperature,22.7,°C
+S05,2024-04-15,Salinity,31.3,PSU
+S05,2024-04-15,Larval density,127.4,ind/m³
+S05,2024-07-15,Water temperature,21.2,°C
+S05,2024-07-15,Salinity,26.9,PSU
+S05,2024-07-15,Larval density,67.8,ind/m³
+S05,2024-10-15,Water temperature,22.6,°C
+S05,2024-10-15,Salinity,32.4,PSU
+S05,2024-10-15,Larval density,125.2,ind/m³
+S05,2025-01-15,Water temperature,26.6,°C
+S05,2025-01-15,Salinity,35.7,PSU
+S05,2025-01-15,Larval density,185.2,ind/m³
+S05,2025-04-15,Water temperature,23.4,°C
+S05,2025-04-15,Salinity,31.6,PSU
+S05,2025-04-15,Larval density,134.6,ind/m³
+S05,2025-07-15,Water temperature,19.7,°C
+S05,2025-07-15,Salinity,26.4,PSU
+S05,2025-07-15,Larval density,69.9,ind/m³
+S05,2025-10-15,Water temperature,23.1,°C
+S05,2025-10-15,Salinity,32.3,PSU
+S05,2025-10-15,Larval density,124.6,ind/m³
+S06,2022-01-15,Water temperature,24.0,°C
+S06,2022-01-15,Salinity,34.0,PSU
+S06,2022-01-15,Larval density,146.5,ind/m³
+S06,2022-04-15,Water temperature,22.4,°C
+S06,2022-04-15,Salinity,28.9,PSU
+S06,2022-04-15,Larval density,107.6,ind/m³
+S06,2022-07-15,Water temperature,18.8,°C
+S06,2022-07-15,Salinity,24.8,PSU
+S06,2022-07-15,Larval density,47.8,ind/m³
+S06,2022-10-15,Water temperature,22.0,°C
+S06,2022-10-15,Salinity,31.1,PSU
+S06,2022-10-15,Larval density,108.1,ind/m³
+S06,2023-01-15,Water temperature,25.1,°C
+S06,2023-01-15,Salinity,35.5,PSU
+S06,2023-01-15,Larval density,161.1,ind/m³
+S06,2023-04-15,Water temperature,21.3,°C
+S06,2023-04-15,Salinity,29.4,PSU
+S06,2023-04-15,Larval density,116.6,ind/m³
+S06,2023-07-15,Water temperature,18.1,°C
+S06,2023-07-15,Salinity,24.3,PSU
+S06,2023-07-15,Larval density,61.0,ind/m³
+S06,2023-10-15,Water temperature,22.2,°C
+S06,2023-10-15,Salinity,29.8,PSU
+S06,2023-10-15,Larval density,114.3,ind/m³
+S06,2024-01-15,Water temperature,24.9,°C
+S06,2024-01-15,Salinity,33.9,PSU
+S06,2024-01-15,Larval density,149.8,ind/m³
+S06,2024-04-15,Water temperature,21.6,°C
+S06,2024-04-15,Salinity,30.5,PSU
+S06,2024-04-15,Larval density,103.0,ind/m³
+S06,2024-07-15,Water temperature,18.5,°C
+S06,2024-07-15,Salinity,24.2,PSU
+S06,2024-07-15,Larval density,40.1,ind/m³
+S06,2024-10-15,Water temperature,21.8,°C
+S06,2024-10-15,Salinity,28.9,PSU
+S06,2024-10-15,Larval density,110.7,ind/m³
+S06,2025-01-15,Water temperature,23.8,°C
+S06,2025-01-15,Salinity,35.0,PSU
+S06,2025-01-15,Larval density,157.4,ind/m³
+S06,2025-04-15,Water temperature,21.0,°C
+S06,2025-04-15,Salinity,30.3,PSU
+S06,2025-04-15,Larval density,105.4,ind/m³
+S06,2025-07-15,Water temperature,17.9,°C
+S06,2025-07-15,Salinity,24.1,PSU
+S06,2025-07-15,Larval density,55.1,ind/m³
+S06,2025-10-15,Water temperature,21.7,°C
+S06,2025-10-15,Salinity,30.4,PSU
+S06,2025-10-15,Larval density,113.9,ind/m³

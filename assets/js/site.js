@@ -5,7 +5,7 @@ const NAV = [
   { label: "Research", page: "research.html" },
   { label: "Team", page: "people.html" },
   { label: "Publications", page: "publications.html" },
-  { label: "Data", page: "data.html" },
+  { label: "Mangrove database", page: "mangroves.html" },
   { label: "Join us", page: "join.html" },
 ];
 

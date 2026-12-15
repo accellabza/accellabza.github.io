@@ -2,79 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mangrove biodiversity data, ACCEL Lab</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Mangrove database, ACCEL Lab</title>
+  <meta http-equiv="refresh" content="0; url=mangroves.html">
+  <link rel="canonical" href="mangroves.html">
 </head>
 <body>
-  <div id="site-header"></div>
-  <main class="wrap">
-    <div class="page-head">
-      <h1>Mangrove biodiversity in South Africa</h1>
-      <p>Taxonomic and functional biodiversity of the animals living in South Africa's mangrove forests. Choose a site on the map or in the list to see its records, then download the data.</p>
-    </div>
-
-    <div id="sample-notice" class="notice" hidden>
-      These sites and values are sample data. They will be replaced with the lab's own records.
-    </div>
-
-    <div class="stats" style="margin-bottom:28px">
-      <div class="stat"><div class="num" id="stat-sites">–</div><div class="lbl">Mangrove sites</div></div>
-      <div class="stat"><div class="num" id="stat-obs">–</div><div class="lbl">Observations</div></div>
-      <div class="stat"><div class="num" id="stat-vars">–</div><div class="lbl">Variables</div></div>
-      <div class="stat"><div class="num" id="stat-years">–</div><div class="lbl">Years covered</div></div>
-    </div>
-
-    <div class="explorer">
-      <aside class="side">
-        <div class="filters">
-          <label for="f-habitat">Habitat</label>
-          <select id="f-habitat"></select>
-          <label for="f-region">Region</label>
-          <select id="f-region"></select>
-        </div>
-        <div id="legend" style="margin-top:16px"></div>
-        <ul class="site-list" id="site-list"></ul>
-      </aside>
-      <div id="map"></div>
-    </div>
-
-    <div class="detail" id="detail">
-      <div class="detail-head">
-        <div>
-          <h2 id="d-name" style="margin:0"></h2>
-          <div id="d-sub" style="color:var(--muted)"></div>
-        </div>
-        <button class="button" id="d-download">Download this site (CSV)</button>
-      </div>
-      <div class="props" id="d-props"></div>
-      <div class="var-tabs" id="d-vars"></div>
-      <div class="chart-box"><canvas id="chart"></canvas></div>
-    </div>
-
-    <section style="padding-top:72px">
-      <h2>Download the data</h2>
-      <ul class="downloads">
-        <li>
-          <div><strong>Mangrove sites</strong><div class="fmt">GeoJSON with site locations and attributes</div></div>
-          <a href="data/sites.geojson" download>Download sites</a>
-        </li>
-        <li>
-          <div><strong>All measurements</strong><div class="fmt">CSV with one row per measurement: site, date, variable, value and unit</div></div>
-          <a href="data/measurements.csv" download>Download measurements</a>
-        </li>
-      </ul>
-      <p style="margin-top:20px;color:var(--muted)">If you use these data, please cite the archived version. Links to archived datasets with DOIs will be listed here.</p>
-    </section>
-  </main>
-  <div id="site-footer"></div>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-  <script src="assets/js/site.js"></script>
-  <script src="assets/js/data-explorer.js"></script>
+  <p>This page has moved to the <a href="mangroves.html">mangrove database</a>.</p>
 </body>
 </html>

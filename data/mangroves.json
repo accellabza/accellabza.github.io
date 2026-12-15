@@ -1,0 +1,653 @@
+{
+ "sample": true,
+ "about": "Draft: the 32 estuaries and their positions are provisional and positions are approximate estuary mouths. Species counts are placeholders, except the tree species at Kosi Bay, until the lab's survey data are added.",
+ "sites": [
+  {
+   "id": "kosi",
+   "name": "Kosi Bay",
+   "province": "KwaZulu-Natal",
+   "lat": -26.9,
+   "lng": 32.88,
+   "area_ha": null,
+   "counts": {
+    "trees": 6,
+    "crabs": 25,
+    "gastropods": 18
+   },
+   "species": {
+    "trees": [
+     "Avicennia marina",
+     "Bruguiera gymnorrhiza",
+     "Rhizophora mucronata",
+     "Ceriops tagal",
+     "Lumnitzera racemosa",
+     "Xylocarpus granatum"
+    ],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": "Tree species: Adams & Rajkaran (2021), Estuarine, Coastal and Shelf Science."
+  },
+  {
+   "id": "stlucia",
+   "name": "St Lucia",
+   "province": "KwaZulu-Natal",
+   "lat": -28.38,
+   "lng": 32.42,
+   "area_ha": null,
+   "counts": {
+    "trees": 4,
+    "crabs": 22,
+    "gastropods": 13
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mfolozi",
+   "name": "Mfolozi",
+   "province": "KwaZulu-Natal",
+   "lat": -28.42,
+   "lng": 32.43,
+   "area_ha": null,
+   "counts": {
+    "trees": 4,
+    "crabs": 21,
+    "gastropods": 12
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mzingazi",
+   "name": "Mzingazi",
+   "province": "KwaZulu-Natal",
+   "lat": -28.78,
+   "lng": 32.1,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 17,
+    "gastropods": 10
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mhlathuze",
+   "name": "uMhlathuze",
+   "province": "KwaZulu-Natal",
+   "lat": -28.83,
+   "lng": 32.07,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 20,
+    "gastropods": 14
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mlalazi",
+   "name": "uMlalazi",
+   "province": "KwaZulu-Natal",
+   "lat": -28.95,
+   "lng": 31.82,
+   "area_ha": null,
+   "counts": {
+    "trees": 4,
+    "crabs": 19,
+    "gastropods": 12
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mdloti",
+   "name": "Mdloti",
+   "province": "KwaZulu-Natal",
+   "lat": -29.65,
+   "lng": 31.13,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 13,
+    "gastropods": 12
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mhlanga",
+   "name": "Mhlanga",
+   "province": "KwaZulu-Natal",
+   "lat": -29.7,
+   "lng": 31.1,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 17,
+    "gastropods": 10
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mgeni",
+   "name": "Mgeni (Beachwood)",
+   "province": "KwaZulu-Natal",
+   "lat": -29.81,
+   "lng": 31.04,
+   "area_ha": null,
+   "counts": {
+    "trees": 5,
+    "crabs": 19,
+    "gastropods": 11
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "durban",
+   "name": "Durban Bay",
+   "province": "KwaZulu-Natal",
+   "lat": -29.88,
+   "lng": 31.03,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 18,
+    "gastropods": 8
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mtamvuna",
+   "name": "Mtamvuna",
+   "province": "Eastern Cape",
+   "lat": -31.08,
+   "lng": 30.19,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 10,
+    "gastropods": 8
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mzamba",
+   "name": "Mzamba",
+   "province": "Eastern Cape",
+   "lat": -31.11,
+   "lng": 30.17,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 11,
+    "gastropods": 8
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mnyameni",
+   "name": "Mnyameni",
+   "province": "Eastern Cape",
+   "lat": -31.17,
+   "lng": 30.12,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 15,
+    "gastropods": 7
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mtentu",
+   "name": "Mtentu",
+   "province": "Eastern Cape",
+   "lat": -31.24,
+   "lng": 30.05,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 17,
+    "gastropods": 5
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "msikaba",
+   "name": "Msikaba",
+   "province": "Eastern Cape",
+   "lat": -31.32,
+   "lng": 29.97,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 14,
+    "gastropods": 7
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mzintlava",
+   "name": "Mzintlava",
+   "province": "Eastern Cape",
+   "lat": -31.44,
+   "lng": 29.8,
+   "area_ha": null,
+   "counts": {
+    "trees": 1,
+    "crabs": 15,
+    "gastropods": 9
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mntafufu",
+   "name": "Mntafufu",
+   "province": "Eastern Cape",
+   "lat": -31.56,
+   "lng": 29.63,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 14,
+    "gastropods": 8
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mzimvubu",
+   "name": "Mzimvubu",
+   "province": "Eastern Cape",
+   "lat": -31.63,
+   "lng": 29.55,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 7,
+    "gastropods": 8
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mngazi",
+   "name": "Mngazi",
+   "province": "Eastern Cape",
+   "lat": -31.68,
+   "lng": 29.46,
+   "area_ha": null,
+   "counts": {
+    "trees": 1,
+    "crabs": 12,
+    "gastropods": 8
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mngazana",
+   "name": "Mngazana",
+   "province": "Eastern Cape",
+   "lat": -31.69,
+   "lng": 29.42,
+   "area_ha": null,
+   "counts": {
+    "trees": 1,
+    "crabs": 11,
+    "gastropods": 10
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mtakatye",
+   "name": "Mtakatye",
+   "province": "Eastern Cape",
+   "lat": -31.87,
+   "lng": 29.27,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 8,
+    "gastropods": 7
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mdumbi",
+   "name": "Mdumbi",
+   "province": "Eastern Cape",
+   "lat": -31.93,
+   "lng": 29.21,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 12,
+    "gastropods": 8
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mtata",
+   "name": "Mtata",
+   "province": "Eastern Cape",
+   "lat": -31.95,
+   "lng": 29.17,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 11,
+    "gastropods": 8
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "bulungula",
+   "name": "Bulungula",
+   "province": "Eastern Cape",
+   "lat": -32.12,
+   "lng": 29.03,
+   "area_ha": null,
+   "counts": {
+    "trees": 1,
+    "crabs": 13,
+    "gastropods": 7
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "xhora",
+   "name": "Xhora",
+   "province": "Eastern Cape",
+   "lat": -32.16,
+   "lng": 28.98,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 9,
+    "gastropods": 7
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "mbashe",
+   "name": "Mbashe",
+   "province": "Eastern Cape",
+   "lat": -32.27,
+   "lng": 28.9,
+   "area_ha": null,
+   "counts": {
+    "trees": 1,
+    "crabs": 5,
+    "gastropods": 7
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "nqabara",
+   "name": "Nqabara",
+   "province": "Eastern Cape",
+   "lat": -32.33,
+   "lng": 28.82,
+   "area_ha": null,
+   "counts": {
+    "trees": 3,
+    "crabs": 10,
+    "gastropods": 6
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "nxaxo",
+   "name": "Nxaxo / Ngqusi",
+   "province": "Eastern Cape",
+   "lat": -32.55,
+   "lng": 28.53,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 7,
+    "gastropods": 6
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "kobonqaba",
+   "name": "Kobonqaba",
+   "province": "Eastern Cape",
+   "lat": -32.61,
+   "lng": 28.49,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 9,
+    "gastropods": 7
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "kei",
+   "name": "Great Kei",
+   "province": "Eastern Cape",
+   "lat": -32.68,
+   "lng": 28.38,
+   "area_ha": null,
+   "counts": {
+    "trees": 1,
+    "crabs": 10,
+    "gastropods": 4
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "gqunube",
+   "name": "Gqunube",
+   "province": "Eastern Cape",
+   "lat": -32.93,
+   "lng": 28.03,
+   "area_ha": null,
+   "counts": {
+    "trees": 1,
+    "crabs": 9,
+    "gastropods": 5
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  },
+  {
+   "id": "nahoon",
+   "name": "Nahoon",
+   "province": "Eastern Cape",
+   "lat": -32.99,
+   "lng": 27.95,
+   "area_ha": null,
+   "counts": {
+    "trees": 2,
+    "crabs": 10,
+    "gastropods": 3
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "",
+   "source": ""
+  }
+ ]
+}

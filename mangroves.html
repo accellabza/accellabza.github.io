@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mangrove database, ACCEL Lab</title>
+  <meta name="description" content="An interactive database of South Africa's mangrove estuaries, with the number of mangrove tree, crab and gastropod species recorded at each site.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Mangroves of South Africa</h1>
+      <p>A database of the 32 estuaries where mangroves grow in South Africa, from Kosi Bay near the Mozambique border to Nahoon in the Eastern Cape, the southern limit of mangroves in Africa. Choose a site to see how many species of mangrove tree, crab and gastropod have been recorded there.</p>
+    </div>
+
+    <p id="mg-sample" class="notice" hidden></p>
+
+    <div class="stats" id="mg-stats"></div>
+
+    <div class="mg-controls">
+      <div class="mg-metric" role="group" aria-label="Show on the map">
+        <button type="button" data-metric="trees" class="on">Mangrove trees</button>
+        <button type="button" data-metric="crabs">Crabs</button>
+        <button type="button" data-metric="gastropods">Gastropods</button>
+      </div>
+      <div class="mg-filters">
+        <input id="mg-search" type="search" placeholder="Find an estuary" aria-label="Find an estuary">
+        <select id="mg-province" aria-label="Province"></select>
+      </div>
+    </div>
+
+    <div class="explorer mg-explorer">
+      <aside class="side">
+        <p class="mg-hint" id="mg-hint"></p>
+        <ul class="site-list" id="mg-list"></ul>
+      </aside>
+      <div id="map" aria-label="Map of mangrove estuaries"></div>
+    </div>
+
+    <section class="mg-detail" id="mg-detail" hidden>
+      <div class="detail-head">
+        <div>
+          <h2 id="mg-name"></h2>
+          <div id="mg-where" class="mg-where"></div>
+        </div>
+        <button class="button" id="mg-download-site" type="button">Download this site (CSV)</button>
+      </div>
+      <div class="mg-counts" id="mg-counts"></div>
+      <div class="mg-species" id="mg-species"></div>
+      <p class="mg-source" id="mg-source"></p>
+    </section>
+
+    <section class="mg-gradient">
+      <div class="section-title">
+        <h2 id="mg-gradient-title">North to south</h2>
+      </div>
+      <p class="mg-hint">Sites are ordered from the northernmost (top) to the southernmost (bottom). Choose a bar to open that site.</p>
+      <div id="mg-bars" class="mg-bars"></div>
+    </section>
+
+    <section class="mg-downloads">
+      <h2>Download the database</h2>
+      <ul class="downloads">
+        <li>
+          <div><strong>All sites</strong><div class="fmt">CSV with one row per site: location and the number of tree, crab and gastropod species</div></div>
+          <button class="button" id="mg-download-all" type="button">Download CSV</button>
+        </li>
+        <li>
+          <div><strong>Full database</strong><div class="fmt">JSON with every site, including species lists</div></div>
+          <a href="data/mangroves.json" download>Download JSON</a>
+        </li>
+      </ul>
+      <p class="mg-hint" style="margin-top:20px">If you use these data, please cite the lab. A citable, archived version with a DOI will be listed here.</p>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/mangroves.js"></script>
+</body>
+</html>

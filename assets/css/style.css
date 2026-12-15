@@ -266,3 +266,44 @@ input, select { font: inherit; font-size: 1rem; padding: 10px 12px; border: 1px 
 .data-band .ph.survey img { object-position: 50% 60%; }
 .data-band .ph:not(.survey) img { object-position: 38% 50%; }
 .values.single { grid-template-columns: minmax(0, 1fr); }
+
+/* ---------- Mangrove database ---------- */
+.mg-controls { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.mg-metric { display: flex; border: 1px solid var(--ink); }
+.mg-metric button { font: inherit; font-size: .98rem; padding: 10px 18px; background: #fff; color: var(--ink); border: 0; cursor: pointer; }
+.mg-metric button + button { border-left: 1px solid var(--ink); }
+.mg-metric button.on { background: var(--ink); color: #fff; }
+.mg-filters { display: flex; gap: 10px; flex-wrap: wrap; }
+.mg-filters input { min-width: 220px; }
+.mg-explorer #map { background: #dde7e9; }
+.mg-hint { color: var(--muted); font-size: .92rem; margin: 0 0 6px; }
+.mg-explorer .site-list { margin-top: 10px; }
+.mg-explorer .sub span { margin-right: 8px; }
+.mg-explorer .sub span.cur { color: var(--ink); font-weight: 500; }
+.mg-detail { padding: 48px 0 8px; }
+.mg-detail h2 { margin: 0 0 4px; }
+.mg-where { color: var(--muted); }
+.mg-counts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin: 32px 0; }
+.mg-count .num { font-size: clamp(2.6rem, 5vw, 3.6rem); font-weight: 500; line-height: 1; letter-spacing: -0.02em; }
+.mg-count .lbl { margin: 6px 0 12px; }
+.mg-count-track, .mg-bar-track { display: block; height: 6px; background: var(--wash); }
+.mg-count-track span, .mg-bar-track span { display: block; height: 100%; }
+.mg-count-note { color: var(--muted); font-size: .85rem; margin-top: 6px; }
+.mg-species { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; border-top: 1px solid var(--rule); padding-top: 24px; }
+.mg-species h3 { font-size: 1rem; margin-bottom: 8px; }
+.mg-species ul { margin: 0; padding: 0; list-style: none; font-size: .95rem; }
+.mg-species li { padding: 3px 0; }
+.mg-source { color: var(--muted); font-size: .9rem; margin-top: 20px; }
+.mg-gradient { padding-top: 72px; }
+.mg-bars { display: grid; gap: 2px; margin-top: 16px; }
+.mg-bar { display: grid; grid-template-columns: 14rem minmax(0, 1fr) 2.5rem; gap: 16px; align-items: center; font: inherit; font-size: .95rem; text-align: left; background: none; border: 0; padding: 7px 8px; cursor: pointer; color: var(--ink); }
+.mg-bar:hover, .mg-bar.on { background: var(--wash); }
+.mg-bar.on .mg-bar-name { font-weight: 500; }
+.mg-bar-track { height: 10px; }
+.mg-bar-val { text-align: right; font-variant-numeric: tabular-nums; }
+.mg-downloads { padding-top: 72px; }
+@media (max-width: 760px) {
+  .mg-counts, .mg-species { grid-template-columns: 1fr; gap: 20px; }
+  .mg-bar { grid-template-columns: 9rem minmax(0, 1fr) 2rem; gap: 10px; }
+  .mg-metric { width: 100%; } .mg-metric button { flex: 1; padding: 10px 8px; }
+}

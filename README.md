@@ -11,8 +11,7 @@ It is a plain static site with no build step. Every page reads its content from 
 | Lab name, institution, email, data licence | `data/lab.json` |
 | Team members | `data/people.json` (add `"photo": "assets/img/name.jpg"` after uploading a photo) |
 | Publications | `data/publications.json` (add a `doi` to link the title) |
-| Monitoring sites on the map | `data/sites.geojson` |
-| Time-series measurements | `data/measurements.csv` |
+| Mangrove database (sites, species counts and lists) | `data/mangroves.json` |
 | News items | `data/news.json` |
 | Open projects | `data/projects.json` |
 | Page text | `index.html`, `research.html`, `join.html` |
@@ -34,24 +33,31 @@ For people's portraits, add `"photo": "assets/img/people/name.jpg"` to the perso
 
 Keep photos under about 500 KB each (export at roughly 2000 px wide, JPG quality 75) so the site loads quickly. Photo credits can go in `photoCredits` in `data/lab.json`.
 
-### Data formats
+### Mangrove database format
 
-**`data/sites.geojson`** holds one Point feature per site. The `id`, `name`, `habitat` and `region` properties are required. Any other properties, such as `depth_m`, show up automatically in the site detail panel. Remove `"sample": true` at the top once the data are real, so the "Sample data" banner goes away.
+`data/mangroves.json` has one entry per estuary:
 
-**`data/measurements.csv`** is in long format, with one row per observation:
-
+```json
+{
+  "id": "mngazana",
+  "name": "Mngazana",
+  "province": "Eastern Cape",
+  "lat": -31.69, "lng": 29.42,
+  "area_ha": 150,
+  "counts": { "trees": 3, "crabs": 18, "gastropods": 9 },
+  "species": {
+    "trees": ["Avicennia marina", "Bruguiera gymnorhiza", "Rhizophora mucronata"],
+    "crabs": [], "gastropods": []
+  },
+  "notes": "", "source": ""
+}
 ```
-site_id,date,variable,value,unit
-S01,2024-03-15,Water temperature,28.4,°C
-```
 
-`site_id` must match a site `id`, and `date` is `YYYY-MM-DD`. Any new `variable` gets its own chart tab automatically.
-
-The habitat colours are set at the top of `assets/js/data-explorer.js`.
+When a species list is filled in, the page counts the list and ignores the number in `counts`. The `id` becomes the site's link, for example `mangroves.html#mngazana`. Set `"sample": false` at the top of the file once the data are real, so the sample notice goes away.
 
 ## Large datasets
 
-GitHub Pages works best with files under about 50 MB. Archive the full datasets in a repository such as Zenodo or PANGAEA to get a DOI. Keep a summary here and link to the archive from `data.html`.
+GitHub Pages works best with files under about 50 MB. Archive the full datasets in a repository such as Zenodo or PANGAEA to get a DOI. Keep a summary here and link to the archive from `mangroves.html`.
 
 ## Previewing locally
 

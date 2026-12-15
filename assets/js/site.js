@@ -70,7 +70,7 @@ function renderHeader(lab) {
   document.getElementById("site-header").innerHTML = `
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="index.html">${esc(lab.shortName)}</a>
+        <a class="brand" href="index.html"><img src="assets/img/logos/accel.png" alt="" width="56" height="56"><span>${esc(lab.shortName)}</span></a>
         <button class="nav-toggle" aria-expanded="false">Menu</button>
         <nav class="nav" aria-label="Main">${links}</nav>
       </div>
@@ -86,6 +86,13 @@ function renderFooter(lab) {
   const socials = Object.entries(lab.socials || {}).filter(([, u]) => u)
     .map(([k, u]) => `<p><a href="${esc(u)}" target="_blank" rel="noopener">${SOCIAL_LABELS[k] || k}</a></p>`).join("");
   document.getElementById("site-footer").innerHTML = `
+    <section class="affiliations" aria-label="Affiliations">
+      <div class="wrap">
+        <a href="index.html"><img src="assets/img/logos/accel.png" alt="ACCEL Lab" class="logo-accel"></a>
+        <a href="https://www.uct.ac.za" target="_blank" rel="noopener"><img src="assets/img/logos/uct.png" alt="University of Cape Town" class="logo-uct"></a>
+        <a href="https://science.uct.ac.za/department-biological-sciences" target="_blank" rel="noopener"><img src="assets/img/logos/biological-sciences.png" alt="Department of Biological Sciences, University of Cape Town" class="logo-bio"></a>
+      </div>
+    </section>
     <footer class="site-footer">
       <div class="wrap">
         <div class="cols">

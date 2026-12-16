@@ -5,7 +5,7 @@ const NAV = [
   { label: "Research", page: "research.html" },
   { label: "Team", page: "people.html" },
   { label: "Publications", page: "publications.html" },
-  { label: "Mangrove database", page: "mangroves.html" },
+  { label: "Agulhas Mangrove Database", page: "mangroves.html" },
   { label: "Join us", page: "join.html" },
 ];
 
@@ -112,35 +112,91 @@ function renderFooter(lab) {
     </footer>`;
 }
 
-/* ---------- Team ---------- */
+/* ---------- Team ----------
+   data/people.json: "group" sets the heading, "status" is "current" or "alumni".
+   The person in the "Principal investigator" group is shown first, with a full bio. */
 async function renderPeople() {
   const el = document.getElementById("people");
   if (!el) return;
-  let people = await loadJSON("data/people.json");
-  const home = !!el.dataset.home;
-  if (home) people = people.filter(p => p.group !== "Alumni");
-  const groups = home ? [null] : [...new Set(people.map(p => p.group))];
-  el.innerHTML = groups.map(g => `
-    ${g ? `<h2 class="group-title">${esc(g)}</h2>` : ""}
-    <div class="people-grid${home ? " compact" : ""}">
-      ${people.filter(p => !g || p.group === g).map(p => `
-        <div class="person">
-          <figure class="ph"${p.photo ? ` data-src="${esc(p.photo)}" data-alt="${esc(p.name)}"` : ""}>
-            <span class="initials" aria-hidden="true">${initials(p.name)}</span>
-          </figure>
-          <h3>${esc(p.name)}</h3>
-          <div class="role">${esc(p.role)}</div>
-          ${p.bio && !home ? `<p>${esc(p.bio)}</p>` : ""}
-          <div class="links">
-            ${p.email ? `<a href="mailto:${esc(p.email)}">Email</a>` : ""}
-            ${p.website ? `<a href="${esc(p.website)}" target="_blank" rel="noopener">Website</a>` : ""}
-            ${p.scholar ? `<a href="${esc(p.scholar)}" target="_blank" rel="noopener">Google Scholar</a>` : ""}
-            ${p.researchgate ? `<a href="${esc(p.researchgate)}" target="_blank" rel="noopener">ResearchGate</a>` : ""}
-            ${p.orcid ? `<a href="${esc(p.orcid)}" target="_blank" rel="noopener">ORCID</a>` : ""}
-          </div>
-        </div>`).join("")}
-    </div>`).join("");
-  loadPhotos(el);
+  const people = await loadJSON("data/people.json");
+  const paras = b => (Array.isArray(b) ? b : b ? [b] : []);
+  // *text* in data/people.json becomes italics (for species names).
+  const rich = s => esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>");
+  const joinNames = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+  const spiritLine = p => p.spirit ? `<p class="pd-spirit"><span>Spirit animal</span>${esc(p.spirit)}</p>` : "";
+  const links = p => [
+    p.email && `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>`,
+    p.scholar && `<a href="${esc(p.scholar)}" target="_blank" rel="noopener">Google Scholar</a>`,
+    p.researchgate && `<a href="${esc(p.researchgate)}" target="_blank" rel="noopener">ResearchGate</a>`,
+    p.orcid && `<a href="${esc(p.orcid)}" target="_blank" rel="noopener">ORCID</a>`,
+    p.website && `<a href="${esc(p.website)}" target="_blank" rel="noopener">Website</a>`,
+  ].filter(Boolean).join("");
+  const face = (p, cls) => `<span class="${cls}">${p.photo ? `<img src="${esc(p.photo)}" alt="">` : `<span class="initials">${p.name.includes(" ") && !/student|alumni name/i.test(p.name) ? initials(p.name) : ""}</span>`}</span>`;
+
+  const pi = people.filter(p => p.group === "Principal investigator");
+  const current = people.filter(p => p.status !== "alumni" && p.group !== "Principal investigator");
+  const alumni = people.filter(p => p.status === "alumni");
+  const groups = [...new Set(current.map(p => p.group))];
+  const thumb = p => `
+    <button type="button" class="member" data-i="${people.indexOf(p)}">
+      ${face(p, "member-photo")}
+      <span class="member-name">${esc(p.name)}</span>
+      <span class="member-role">${esc(p.role || "")}</span>
+      ${p.now ? `<span class="member-now">Now: ${esc(p.now)}</span>` : ""}
+    </button>`;
+
+  el.innerHTML =
+    pi.map(p => `
+      <section class="pi">
+        ${face(p, "pi-photo")}
+        <div>
+          <h2>${esc(p.name)}</h2>
+          <p class="pi-role">${esc(p.role || "")}</p>
+          ${paras(p.bio).map(t => `<p>${esc(t)}</p>`).join("")}
+          ${spiritLine(p)}
+          <p class="pi-links">${links(p)}</p>
+        </div>
+      </section>`).join("") +
+    groups.map(g => `
+      <section class="team-group">
+        <h2>${esc(g)}</h2>
+        <div class="members">${current.filter(p => p.group === g).map(thumb).join("")}</div>
+      </section>`).join("") +
+    `<section class="team-group">
+      <h2>Alumni</h2>
+      ${alumni.length ? `<div class="members">${alumni.map(thumb).join("")}</div>` : `<p class="muted">Former lab members will be listed here.</p>`}
+    </section>
+    <dialog class="person-dialog" id="person-dialog" aria-labelledby="pd-name">
+      <button type="button" class="pd-close" aria-label="Close">Close</button>
+      <div class="pd-body" id="pd-body"></div>
+    </dialog>`;
+
+  const dlg = document.getElementById("person-dialog");
+  el.querySelectorAll(".member").forEach(b => b.addEventListener("click", () => {
+    const p = people[+b.dataset.i];
+    const degrees = p.degrees || (p.project ? [{ degree: "", years: p.years || "", project: p.project }] : []);
+    const cos = p.cosupervisors || (p.cosupervisor ? [p.cosupervisor] : []);
+    document.getElementById("pd-body").innerHTML = `
+      ${face(p, "pd-photo")}
+      <div>
+        <h2 id="pd-name">${esc(p.name)}</h2>
+        <p class="pi-role">${esc(p.role || "")}</p>
+        ${degrees.length ? `<div class="pd-degrees">${degrees.map(d => `
+          <div class="pd-degree">
+            <div class="pd-degree-head">${esc(d.degree)}${d.degree && d.years ? ", " : ""}${esc(d.years)}</div>
+            ${d.project ? `<div class="pd-project">${rich(d.project)}</div>` : ""}
+          </div>`).join("")}</div>` : ""}
+        ${cos.length ? `<p class="muted">Co-supervised by ${joinNames(cos.map(esc))}</p>` : ""}
+        ${paras(p.bio).map(t => `<p>${esc(t)}</p>`).join("")}
+        ${spiritLine(p)}
+        ${p.now ? `<p><strong>Now:</strong> ${esc(p.now)}</p>` : ""}
+        <p class="pi-links">${links(p)}</p>
+      </div>`;
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+  }));
+  const close = () => (dlg.close ? dlg.close() : dlg.removeAttribute("open"));
+  dlg.querySelector(".pd-close").addEventListener("click", close);
+  dlg.addEventListener("click", e => { if (e.target === dlg) close(); });
 }
 
 /* ---------- Publications ---------- */

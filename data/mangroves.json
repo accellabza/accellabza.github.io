@@ -370,26 +370,6 @@
    "source": ""
   },
   {
-   "id": "mngazi",
-   "name": "Mngazi",
-   "province": "Eastern Cape",
-   "lat": -31.68,
-   "lng": 29.46,
-   "area_ha": null,
-   "counts": {
-    "trees": 1,
-    "crabs": 12,
-    "gastropods": 8
-   },
-   "species": {
-    "trees": [],
-    "crabs": [],
-    "gastropods": []
-   },
-   "notes": "",
-   "source": ""
-  },
-  {
    "id": "mngazana",
    "name": "Mngazana",
    "province": "Eastern Cape",
@@ -647,6 +627,26 @@
     "gastropods": []
    },
    "notes": "",
+   "source": ""
+  },
+  {
+   "id": "tyolomnqa",
+   "name": "Tyolomnqa",
+   "province": "Eastern Cape",
+   "lat": -33.21,
+   "lng": 27.62,
+   "area_ha": null,
+   "counts": {
+    "trees": 1,
+    "crabs": 5,
+    "gastropods": 3
+   },
+   "species": {
+    "trees": [],
+    "crabs": [],
+    "gastropods": []
+   },
+   "notes": "Southern limit of mangroves in Africa.",
    "source": ""
   }
  ]

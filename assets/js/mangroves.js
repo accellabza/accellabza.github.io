@@ -12,18 +12,36 @@
   const $ = id => document.getElementById(id);
   const html = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  const [db, coast] = await Promise.all([
+  // "mangroveDatabase" in data/lab.json: "construction" shows the coming-soon notice,
+  // "preview" shows the database with a notice, "live" shows the database.
+  const lab = await fetch("data/lab.json", { cache: "no-cache" }).then(r => r.json()).catch(() => ({}));
+  const mode = lab.mangroveDatabase || "live";
+  if (mode === "construction") {
+    $("mg-construction").hidden = false;
+    document.querySelectorAll(".mg-email").forEach(a => { a.href = "mailto:" + (lab.email || ""); });
+    loadPhotos();
+    return;
+  }
+  $("mg-app").hidden = false;
+
+  const [db, coast, catalogue] = await Promise.all([
     fetch("data/mangroves.json", { cache: "no-cache" }).then(r => r.json()),
     fetch("data/coastline.geojson").then(r => r.json()).catch(() => null),
+    fetch("data/species.json", { cache: "no-cache" }).then(r => r.json()).catch(() => ({})),
   ]);
+  const photoOf = {};
+  KEYS.forEach(k => (catalogue[k] || []).forEach(sp => { photoOf[sp.name] = sp; }));
 
   // A site's count is the length of its species list when the list is filled in, otherwise the number given in "counts".
   const count = (s, k) => (s.species?.[k]?.length ? s.species[k].length : (s.counts?.[k] ?? 0));
   const sites = db.sites.slice().sort((a, b) => b.lat - a.lat); // north to south
   const max = Object.fromEntries(KEYS.map(k => [k, Math.max(1, ...sites.map(s => count(s, k)))]));
-  let metric = "trees", selected = null;
+  let metric = "trees", selected = null, galleryGroup = "trees", highlight = null;
 
-  if (db.sample) { $("mg-sample").hidden = false; $("mg-sample").textContent = db.about || "These are sample data."; }
+  const notes = [];
+  if (mode === "preview") notes.push("Preview: this page is under construction and is not shown to visitors yet.");
+  if (db.sample) notes.push(db.about || "These are sample data.");
+  if (notes.length) { $("mg-sample").hidden = false; $("mg-sample").textContent = notes.join(" "); }
 
   // Summary figures: species recorded across all sites when lists exist, otherwise the richest single site.
   // Each group uses its species lists once every site has one; until then it shows the richest site.
@@ -65,7 +83,9 @@
     const c = GROUPS[metric].color;
     sites.forEach(s => {
       const v = count(s, metric);
+      const has = !highlight || (s.species?.[galleryGroup] || []).includes(highlight);
       markers[s.id].setStyle({ fillColor: c, radius: 5 + 13 * Math.sqrt(v / max[metric]),
+        fillOpacity: has ? .9 : .15, opacity: has ? 1 : .3,
         weight: s.id === selected ? 3 : 1.5, color: s.id === selected ? "#17211d" : "#fff" });
     });
   }
@@ -127,11 +147,15 @@
     $("mg-species").innerHTML = KEYS.map(k => {
       const list = s.species?.[k] || [];
       return `<div><h3>${GROUPS[k].label}</h3>${list.length
-        ? `<ul>${list.map(n => `<li><em>${html(n)}</em></li>`).join("")}</ul>`
+        ? `<ul>${list.map(n => {
+            const sp = photoOf[n];
+            const img = sp && sp.photo ? `<span class="mg-sp-thumb" data-src="${html(sp.photo)}"></span>` : `<span class="mg-sp-thumb empty"></span>`;
+            return `<li>${img}<span><em>${html(n)}</em>${sp && sp.common ? `<br><span class="mg-common">${html(sp.common)}</span>` : ""}</span></li>`;
+          }).join("")}</ul>`
         : `<p class="mg-hint">Species list to come.</p>`}</div>`;
     }).join("");
     $("mg-source").textContent = [s.notes, s.source ? `Source: ${s.source}` : ""].filter(Boolean).join(" ");
-    $("mg-download-site").onclick = () => download([s], `${s.id}_mangrove_biodiversity.csv`);
+    thumbs($("mg-species"));
     drawList(); drawBars();
     const li = $("mg-list").querySelector(`li[data-id="${CSS.escape(id)}"]`);
     if (li) li.scrollIntoView({ block: "nearest" });
@@ -140,18 +164,45 @@
     if (fly) $("mg-detail").scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 
-  // ---------- Downloads ----------
-  function download(rows, name) {
-    const cell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
-    const head = ["id", "name", "province", "latitude", "longitude", "tree_species", "crab_species", "gastropod_species", "tree_list", "crab_list", "gastropod_list"];
-    const body = rows.map(s => [s.id, s.name, s.province, s.lat, s.lng, count(s, "trees"), count(s, "crabs"), count(s, "gastropods"),
-      (s.species?.trees || []).join("; "), (s.species?.crabs || []).join("; "), (s.species?.gastropods || []).join("; ")].map(cell).join(","));
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([[head.join(","), ...body].join("\n")], { type: "text/csv" }));
-    a.download = name; a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+
+  // ---------- Species pictures ----------
+  // Small square photos: only shown when the file exists, so missing photos leave a plain tile.
+  function thumbs(root) {
+    root.querySelectorAll(".mg-sp-thumb[data-src]").forEach(el => {
+      const img = new Image(); img.alt = "";
+      img.onload = () => { el.appendChild(img); el.classList.add("has-img"); };
+      img.src = el.dataset.src; el.removeAttribute("data-src");
+    });
   }
-  $("mg-download-all").addEventListener("click", () => download(sites, "south_african_mangroves.csv"));
+  function drawGallery() {
+    const list = catalogue[galleryGroup] || [];
+    const where = n => sites.filter(s => (s.species?.[galleryGroup] || []).includes(n));
+    $("mg-gallery-hint").textContent = list.length
+      ? "Choose a species to highlight the estuaries where it has been recorded."
+      : `Photos and names of ${GROUPS[galleryGroup].label.toLowerCase()} will appear here.`;
+    $("mg-gallery").innerHTML = list.map(sp => {
+      const n = where(sp.name).length;
+      return `<button type="button" class="mg-card${highlight === sp.name ? " on" : ""}" data-name="${html(sp.name)}">
+        <figure class="ph ${galleryGroup === "trees" ? "water" : "mud"}"${sp.photo ? ` data-src="${html(sp.photo)}" data-alt="${html(sp.name)}"` : ""}>
+          <figcaption>Photo to come</figcaption>
+        </figure>
+        <span class="mg-card-name"><em>${html(sp.name)}</em></span>
+        <span class="mg-common">${html(sp.common || "")}</span>
+        <span class="mg-card-sites">${n ? `Recorded at ${n} estuar${n === 1 ? "y" : "ies"}` : "Site records to come"}</span>
+      </button>`;
+    }).join("");
+    loadPhotos($("mg-gallery"));
+    $("mg-gallery").querySelectorAll(".mg-card").forEach(b => b.addEventListener("click", () => {
+      highlight = highlight === b.dataset.name ? null : b.dataset.name;
+      drawGallery(); styleMarkers();
+      if (highlight) $("map").scrollIntoView({ behavior: "smooth", block: "center" });
+    }));
+  }
+  document.querySelectorAll(".mg-gallery-tabs button").forEach(b => b.addEventListener("click", () => {
+    galleryGroup = b.dataset.group; highlight = null;
+    document.querySelectorAll(".mg-gallery-tabs button").forEach(x => x.classList.toggle("on", x === b));
+    drawGallery(); styleMarkers();
+  }));
 
   // ---------- Controls ----------
   document.querySelectorAll(".mg-metric button").forEach(b => b.addEventListener("click", () => {
@@ -163,7 +214,7 @@
   $("mg-province").addEventListener("change", drawList);
 
   map.fitBounds(L.latLngBounds(sites.map(s => [s.lat, s.lng])).pad(0.35));
-  drawList(); drawBars();
+  drawList(); drawBars(); drawGallery();
   const start = location.hash.slice(1);
   if (start && sites.some(s => s.id === start)) select(start, true);
 })().catch(err => {

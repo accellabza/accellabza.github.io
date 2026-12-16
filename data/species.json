@@ -1,0 +1,42 @@
+{
+  "trees": [
+    {
+      "name": "Avicennia marina",
+      "common": "White mangrove",
+      "photo": "assets/img/species/avicennia-marina.jpg"
+    },
+    {
+      "name": "Bruguiera gymnorrhiza",
+      "common": "Black mangrove",
+      "photo": "assets/img/species/bruguiera-gymnorrhiza.jpg"
+    },
+    {
+      "name": "Rhizophora mucronata",
+      "common": "Red mangrove",
+      "photo": "assets/img/species/rhizophora-mucronata.jpg"
+    },
+    {
+      "name": "Ceriops tagal",
+      "common": "Indian mangrove",
+      "photo": "assets/img/species/ceriops-tagal.jpg"
+    },
+    {
+      "name": "Lumnitzera racemosa",
+      "common": "Tonga mangrove",
+      "photo": "assets/img/species/lumnitzera-racemosa.jpg"
+    },
+    {
+      "name": "Xylocarpus granatum",
+      "common": "Cannonball mangrove",
+      "photo": "assets/img/species/xylocarpus-granatum.jpg"
+    }
+  ],
+  "crabs": [
+    {
+      "name": "Scylla serrata",
+      "common": "Giant mud crab",
+      "photo": "assets/img/species/scylla-serrata.jpg"
+    }
+  ],
+  "gastropods": []
+}

@@ -1,44 +1,265 @@
 [
   {
     "name": "Dr Lyle Vorsatz",
-    "role": "Lecturer and lab director",
-    "group": "Principal Investigator",
-    "bio": "Lyle studies how pollution, habitat degradation and climate change affect adult and larval invertebrates and fish, and how those changes scale up to whole ecosystems. Interests: larval ecology, ecophysiology, mangrove ecology, complexity-biodiversity dynamics, plastics, bioinvasions and global change.",
+    "role": "Lecturer and principal investigator",
+    "group": "Principal investigator",
+    "status": "current",
+    "photo": "assets/img/people/lyle-vorsatz.jpg",
     "email": "lyle.vorsatz@uct.ac.za",
     "scholar": "https://scholar.google.co.za/citations?user=UfhFiYQAAAAJ&hl=en",
-    "photo": "",
     "researchgate": "https://www.researchgate.net/profile/Lyle-Vorsatz",
-    "website": ""
+    "orcid": "",
+    "website": "",
+    "bio": [
+      "I’m a coastal ecologist and lecturer in the Department of Biological Sciences at the University of Cape Town. My research uses interdisciplinary approaches to explore how human impacts like pollution, habitat degradation and climate change affect marine ecosystems.",
+      "I focus on the community structure and ecophysiology of adult and larval invertebrates and fish, and, more broadly, on how these changes ripple through ecosystems. My work spans biodiversity–ecosystem function dynamics of intertidal macrophytes, the climate vulnerability of macrofauna and larvae, the interactions between plastics and marine life, and biological invasions. I combine field surveys, experiments, respirometry and 3D imaging, working in mangroves, estuaries, mudflats, rocky shores and kelp forests.",
+      "Research interests: larval ecology, ecophysiology, mangrove ecology, complexity-biodiversity dynamics, plastics, bioinvasions and global change."
+    ],
+    "spirit": "Eagle: always watching, sharp, and always ready."
   },
   {
-    "name": "Postdoc Name",
-    "role": "Postdoctoral Researcher",
-    "group": "Researchers",
-    "bio": "Larval dispersal and connectivity across estuarine gradients.",
-    "email": "",
-    "photo": ""
+    "name": "Thulisile Nkomo",
+    "group": "PhD students",
+    "status": "current",
+    "role": "PhD candidate",
+    "photo": "assets/img/people/thulisile-nkomo.jpg",
+    "degrees": [
+      {
+        "degree": "PhD",
+        "years": "2025 to present",
+        "project": "Using stable isotope analysis to infer trophic dynamics and food web patterns in mangrove ecosystems in South Africa"
+      }
+    ],
+    "cosupervisors": [],
+    "bio": [],
+    "spirit": "Heron: observant, and always ready to swoop in when the moment’s right.",
+    "email": ""
   },
   {
-    "name": "PhD Student Name",
-    "role": "PhD Candidate",
-    "group": "Graduate Students",
-    "bio": "Thermal tolerance of mangrove crab larvae under warming scenarios.",
-    "email": "",
-    "photo": ""
+    "name": "Phumzile Msimanga",
+    "group": "PhD students",
+    "status": "current",
+    "role": "PhD candidate",
+    "photo": "assets/img/people/phumzile-msimanga.jpg",
+    "degrees": [
+      {
+        "degree": "PhD",
+        "years": "2026 to present",
+        "project": "Ecosystem-level impacts of heavy metals on the structure and functioning of South African mangroves"
+      },
+      {
+        "degree": "MSc",
+        "years": "2024 to 2025",
+        "project": "Evaluating microplastic dynamics and ecological interactions in three estuarine ecosystems along the west coast of South Africa"
+      }
+    ],
+    "cosupervisors": [
+      "Dr Lucienne Herman (NRF South African Environmental Observation Network, Nelson Mandela University)"
+    ],
+    "bio": [],
+    "spirit": "Leopard: calm, naturally a loner, and sharper than I look.",
+    "email": ""
   },
   {
-    "name": "MSc Student Name",
-    "role": "MSc Student",
-    "group": "Graduate Students",
-    "bio": "Salinity variability and recruitment in mangrove-fringed estuaries.",
-    "email": "",
-    "photo": ""
+    "name": "Francesca Strydom",
+    "group": "MSc students",
+    "status": "current",
+    "role": "MSc student",
+    "photo": "assets/img/people/francesca-strydom.jpg",
+    "degrees": [
+      {
+        "degree": "MSc",
+        "years": "2026 to present",
+        "project": "Thermal tolerance and metabolic plasticity of the crown crab (*Hymenosoma orbiculare*) across South African marine bioregions"
+      }
+    ],
+    "cosupervisors": [
+      "Professor Francesca Porri (NRF South African Institute for Aquatic Biodiversity, Rhodes University)"
+    ],
+    "bio": [],
+    "spirit": "Fox: cute but ready to fight if and when necessary.",
+    "email": ""
   },
   {
-    "name": "Alumni Name",
-    "role": "Former MSc Student — now at Agency X",
+    "name": "Joy Davids",
+    "group": "MSc students",
+    "status": "current",
+    "role": "MSc student",
+    "photo": "assets/img/people/joy-davids.jpg",
+    "degrees": [
+      {
+        "degree": "MSc",
+        "years": "2025 to present",
+        "project": "Characterisation of GIT associated Apicomplexan parasites in tilapia (*Oreochromis mossambicus* and *O. niloticus*) in South Africa"
+      }
+    ],
+    "cosupervisors": [
+      "Dr Verena Ras (University of Cape Town)",
+      "Dr Kevin Christison (Department of Forestry, Fisheries and the Environment)"
+    ],
+    "bio": [],
+    "spirit": "Turtle: I pop in and then swim off again.",
+    "email": ""
+  },
+  {
+    "name": "Nokwanda Lukhele",
+    "group": "MSc students",
+    "status": "current",
+    "role": "MSc student",
+    "photo": "assets/img/people/nokwanda-lukhele.jpg",
+    "degrees": [
+      {
+        "degree": "MSc",
+        "years": "2026 to present",
+        "project": "The diet and feeding plasticity of keystone mangrove crabs using DNA metabarcoding"
+      }
+    ],
+    "cosupervisors": [
+      "Associate Professor Anusha Rajkaran (University of the Western Cape)"
+    ],
+    "bio": [],
+    "spirit": "Jaguar: quiet strength and determination.",
+    "email": ""
+  },
+  {
+    "name": "Ayanda Xozumti",
+    "group": "MSc students",
+    "status": "current",
+    "role": "MSc student",
+    "photo": "assets/img/people/ayanda-xozumti.jpg",
+    "degrees": [
+      {
+        "degree": "MSc",
+        "years": "2025 to present",
+        "project": "Ecological impacts of microplastics on endobenthic ecosystem engineers in the estuarine systems of the Western Cape, South Africa"
+      }
+    ],
+    "cosupervisors": [
+      "Associate Professor Deena Pillay (University of Cape Town)"
+    ],
+    "bio": [],
+    "spirit": "Dolphin: all chatter, charm and contagious joy.",
+    "email": ""
+  },
+  {
+    "name": "Bianca Louw",
+    "group": "MSc students",
+    "status": "current",
+    "role": "MSc student",
+    "photo": "assets/img/people/bianca-louw.jpg",
+    "degrees": [
+      {
+        "degree": "MSc",
+        "years": "2026 to present",
+        "project": "The influence of mangrove root complexity on epibiont communities"
+      }
+    ],
+    "cosupervisors": [
+      "Associate Professor Anusha Rajkaran (University of the Western Cape)"
+    ],
+    "bio": [],
+    "spirit": "Sea otter: playful, curious, and always balancing hard work with a well-earned nap.",
+    "email": ""
+  },
+  {
+    "name": "Joshua Dwyer-Thiem",
     "group": "Alumni",
-    "bio": "",
-    "photo": ""
+    "status": "alumni",
+    "role": "BSc Honours, 2026",
+    "photo": "",
+    "degrees": [
+      {
+        "degree": "BSc Honours",
+        "years": "2026",
+        "project": "Estuarine and dine: An investigation into the natural diet of the mud crab *Scylla serrata* in South Africa utilising DNA metabarcoding"
+      }
+    ],
+    "cosupervisors": [],
+    "bio": [],
+    "spirit": "",
+    "now": "",
+    "email": ""
+  },
+  {
+    "name": "Luke Reed",
+    "group": "Alumni",
+    "status": "alumni",
+    "role": "BSc Honours, 2026",
+    "photo": "assets/img/people/luke-reed.jpg",
+    "degrees": [
+      {
+        "degree": "BSc Honours",
+        "years": "2026",
+        "project": "Life-history traits and dynamics of an invasive European green crab (*Carcinus maenas*) population on South Africa’s open west coast"
+      }
+    ],
+    "cosupervisors": [
+      "Professor Francesca Porri (NRF South African Institute for Aquatic Biodiversity, Rhodes University)"
+    ],
+    "bio": [],
+    "spirit": "",
+    "now": "",
+    "email": ""
+  },
+  {
+    "name": "Sasha Holloway",
+    "group": "Alumni",
+    "status": "alumni",
+    "role": "MSc, 2023 to 2025",
+    "photo": "",
+    "degrees": [
+      {
+        "degree": "MSc",
+        "years": "2023 to 2025",
+        "project": "The effects of macroplastic debris on the structure and functioning of the invasive Mediterranean mussel *Mytilus galloprovincialis* aggregates"
+      }
+    ],
+    "cosupervisors": [
+      "Dr Maya Pfaff (University of Cape Town)"
+    ],
+    "bio": [],
+    "spirit": "",
+    "now": "",
+    "email": ""
+  },
+  {
+    "name": "Shane Maguire",
+    "group": "Alumni",
+    "status": "alumni",
+    "role": "BSc Honours, 2024",
+    "photo": "",
+    "degrees": [
+      {
+        "degree": "BSc Honours",
+        "years": "2024",
+        "project": "Urbanised estuarine animal-macrophyte associations in False Bay"
+      }
+    ],
+    "cosupervisors": [],
+    "bio": [],
+    "spirit": "",
+    "now": "",
+    "email": ""
+  },
+  {
+    "name": "Cailin Roberts",
+    "group": "Alumni",
+    "status": "alumni",
+    "role": "BSc Honours, 2024",
+    "photo": "",
+    "degrees": [
+      {
+        "degree": "BSc Honours",
+        "years": "2024",
+        "project": "Does kelp holdfast complexity influence the alpha diversity and abundance of holdfast-associated organisms?"
+      }
+    ],
+    "cosupervisors": [
+      "Dr Maggie Reddy (University of Galway)"
+    ],
+    "bio": [],
+    "spirit": "",
+    "now": "",
+    "email": ""
   }
 ]

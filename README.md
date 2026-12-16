@@ -55,6 +55,16 @@ Keep photos under about 500 KB each (export at roughly 2000 px wide, JPG quality
 
 When a species list is filled in, the page counts the list and ignores the number in `counts`. The `id` becomes the site's link, for example `mangroves.html#mngazana`. Set `"sample": false` at the top of the file once the data are real, so the sample notice goes away.
 
+## Mangrove database switch
+
+`"mangroveDatabase"` in `data/lab.json` controls the mangrove database page:
+
+- `"construction"`: visitors see an "under construction" notice (use this while the rest of the site is live)
+- `"preview"`: the database shows, with a note that it is not public yet (use this locally in VS Code)
+- `"live"`: the database shows normally
+
+Species photos and common names are in `data/species.json`. Put square-ish photos in `assets/img/species/`, named as listed there (for example `avicennia-marina.jpg`).
+
 ## Large datasets
 
 GitHub Pages works best with files under about 50 MB. Archive the full datasets in a repository such as Zenodo or PANGAEA to get a DOI. Keep a summary here and link to the archive from `mangroves.html`.

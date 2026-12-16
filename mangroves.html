@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mangrove database, ACCEL Lab</title>
+  <title>Agulhas Mangrove Database, ACCEL Lab</title>
   <meta name="description" content="An interactive database of South Africa's mangrove estuaries, with the number of mangrove tree, crab and gastropod species recorded at each site.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,10 +15,28 @@
   <div id="site-header"></div>
   <main class="wrap">
     <div class="page-head">
-      <h1>Mangroves of South Africa</h1>
-      <p>A database of the 32 estuaries where mangroves grow in South Africa, from Kosi Bay near the Mozambique border to Nahoon in the Eastern Cape, the southern limit of mangroves in Africa. Choose a site to see how many species of mangrove tree, crab and gastropod have been recorded there.</p>
+      <h1>Agulhas Mangrove Database</h1>
+      <p>A database of the 32 estuaries where mangroves grow in South Africa, from Kosi Bay near the Mozambique border to the Tyolomnqa in the Eastern Cape, the southern limit of mangroves in Africa.</p>
     </div>
 
+    <aside class="iucn" aria-label="IUCN status">
+      <div class="iucn-badge"><span class="iucn-code">EN</span><span>Endangered</span></div>
+      <p>The IUCN Red List of Ecosystems assesses the Mangroves of the Agulhas as <strong>Endangered</strong>, meaning they face a high risk of collapse. <a href="https://doi.org/10.32942/X2H322" target="_blank" rel="noopener">Riddin et al. (2024), IUCN Red List of Ecosystems: Mangroves of the Agulhas</a>.</p>
+    </aside>
+
+    <section id="mg-construction" class="mg-construction" hidden>
+      <figure class="ph water" data-src="assets/img/survey.jpg" data-alt="A researcher observing crabs inside a survey quadrat in a mangrove forest">
+        <figcaption>Surveying crabs in a mangrove forest</figcaption>
+      </figure>
+      <div>
+        <h2>This page is under construction</h2>
+        <p>We are building the Agulhas Mangrove Database, an interactive database of all 32 mangrove estuaries in South Africa. It will include a map of every site and the number of mangrove tree, crab and gastropod species recorded at each one, with photographs of the species.</p>
+        <p>In the meantime, read about <a href="research.html">our research</a> or <a href="mailto:" class="mg-email">get in touch</a>.</p>
+      </div>
+    </section>
+
+    <div id="mg-app" hidden>
+      <p class="mg-lead">Choose a site to see how many species of mangrove tree, crab and gastropod have been recorded there.</p>
     <p id="mg-sample" class="notice" hidden></p>
 
     <div class="stats" id="mg-stats"></div>
@@ -49,7 +67,6 @@
           <h2 id="mg-name"></h2>
           <div id="mg-where" class="mg-where"></div>
         </div>
-        <button class="button" id="mg-download-site" type="button">Download this site (CSV)</button>
       </div>
       <div class="mg-counts" id="mg-counts"></div>
       <div class="mg-species" id="mg-species"></div>
@@ -64,20 +81,18 @@
       <div id="mg-bars" class="mg-bars"></div>
     </section>
 
-    <section class="mg-downloads">
-      <h2>Download the database</h2>
-      <ul class="downloads">
-        <li>
-          <div><strong>All sites</strong><div class="fmt">CSV with one row per site: location and the number of tree, crab and gastropod species</div></div>
-          <button class="button" id="mg-download-all" type="button">Download CSV</button>
-        </li>
-        <li>
-          <div><strong>Full database</strong><div class="fmt">JSON with every site, including species lists</div></div>
-          <a href="data/mangroves.json" download>Download JSON</a>
-        </li>
-      </ul>
-      <p class="mg-hint" style="margin-top:20px">If you use these data, please cite the lab. A citable, archived version with a DOI will be listed here.</p>
+    <section class="mg-species-gallery">
+      <div class="section-title"><h2>Species</h2></div>
+      <div class="mg-metric mg-gallery-tabs" role="group" aria-label="Species group">
+        <button type="button" data-group="trees" class="on">Mangrove trees</button>
+        <button type="button" data-group="crabs">Crabs</button>
+        <button type="button" data-group="gastropods">Gastropods</button>
+      </div>
+      <p class="mg-hint" id="mg-gallery-hint"></p>
+      <div class="mg-gallery" id="mg-gallery"></div>
     </section>
+
+    </div>
   </main>
   <div id="site-footer"></div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>

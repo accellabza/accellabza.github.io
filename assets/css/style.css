@@ -307,3 +307,68 @@ input, select { font: inherit; font-size: 1rem; padding: 10px 12px; border: 1px 
   .mg-bar { grid-template-columns: 9rem minmax(0, 1fr) 2rem; gap: 10px; }
   .mg-metric { width: 100%; } .mg-metric button { flex: 1; padding: 10px 8px; }
 }
+
+/* Mangrove database: construction notice and species pictures */
+.mg-construction { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: 56px; align-items: center; padding-bottom: 24px; }
+.mg-construction .ph { aspect-ratio: 4 / 5; }
+@media (max-width: 760px) { .mg-construction { grid-template-columns: 1fr; } .mg-construction .ph { aspect-ratio: 3 / 2; } }
+.mg-species ul li { display: flex; gap: 10px; align-items: center; padding: 5px 0; }
+.mg-sp-thumb { flex: none; width: 44px; height: 44px; background: var(--wash); overflow: hidden; }
+.mg-sp-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mg-common { color: var(--muted); font-size: .88rem; }
+.mg-species-gallery { padding-top: 72px; }
+.mg-gallery-tabs { display: inline-flex; margin-bottom: 14px; }
+.mg-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 28px 20px; margin-top: 12px; }
+.mg-card { font: inherit; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink); display: flex; flex-direction: column; gap: 2px; }
+.mg-card .ph { aspect-ratio: 1 / 1; margin-bottom: 10px; outline: 3px solid transparent; outline-offset: 2px; }
+.mg-card.on .ph { outline-color: var(--ink); }
+.mg-card:hover .mg-card-name { text-decoration: underline; }
+.mg-card-sites { color: var(--muted); font-size: .85rem; margin-top: 4px; }
+.mg-card .ph figcaption::before { content: none; }
+.mg-card .ph.has-img figcaption { display: none; }
+.mg-lead { font-size: 1.05rem; margin-bottom: 20px; }
+
+/* ---------- Team page ---------- */
+.muted { color: var(--muted); }
+.pi { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 48px; align-items: start; padding-bottom: 64px; }
+.pi h2 { margin-bottom: .2em; }
+.pi-role { color: var(--muted); margin-bottom: 1.2em; }
+.pi-photo, .member-photo, .pd-photo { display: block; border-radius: 50%; overflow: hidden; background: var(--sediment); position: relative; }
+.pi-photo { width: 240px; height: 240px; }
+.pi-photo img, .member-photo img, .pd-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pi-photo .initials, .member-photo .initials, .pd-photo .initials { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 2rem; font-weight: 300; }
+.pi-links a { margin-right: 18px; white-space: nowrap; }
+@media (max-width: 760px) { .pi { grid-template-columns: 1fr; gap: 24px; } .pi-photo { width: 180px; height: 180px; } }
+.team-group { border-top: 1px solid var(--rule); padding: 48px 0 16px; }
+.team-group h2 { margin-bottom: 28px; }
+.members { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 36px 24px; }
+.member { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.member-photo { width: 150px; height: 150px; margin-bottom: 12px; outline: 3px solid transparent; outline-offset: 3px; transition: outline-color .15s; }
+.member:hover .member-photo, .member:focus-visible .member-photo { outline-color: var(--ink); }
+.member:hover .member-name { text-decoration: underline; }
+.member-name { font-weight: 500; font-size: 1.05rem; }
+.member-role, .member-now { color: var(--muted); font-size: .92rem; }
+.person-dialog { border: 0; padding: 0; max-width: 760px; width: calc(100% - 32px); color: var(--ink); }
+.person-dialog::backdrop { background: rgba(23, 33, 29, .6); }
+.pd-body { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 32px; padding: 40px; }
+.pd-photo { width: 180px; height: 180px; }
+.pd-project { font-weight: 500; }
+.pd-close { position: absolute; top: 12px; right: 12px; font: inherit; font-size: .9rem; background: none; border: 1px solid var(--rule); padding: 6px 12px; cursor: pointer; }
+@media (max-width: 640px) { .pd-body { grid-template-columns: 1fr; padding: 48px 24px 28px; } .pd-photo { width: 120px; height: 120px; } }
+@media (prefers-reduced-motion: reduce) { .member-photo { transition: none; } }
+
+.pd-degrees { margin: 4px 0 18px; }
+.pd-degree { border-left: 2px solid var(--rule); padding: 2px 0 2px 14px; margin-bottom: 12px; }
+.pd-degree-head { color: var(--muted); font-size: .9rem; }
+.pd-degree .pd-project { font-weight: 500; }
+.pd-spirit span { display: block; color: var(--muted); font-size: .9rem; }
+.person-dialog { max-height: calc(100vh - 48px); overflow-y: auto; }
+.routes.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 860px) { .routes.two { grid-template-columns: 1fr; } }
+
+.iucn { display: flex; gap: 24px; align-items: center; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 20px 0; margin-bottom: 40px; }
+.iucn p { margin: 0; max-width: 52rem; }
+.iucn-badge { flex: none; display: flex; align-items: center; gap: 10px; font-weight: 500; }
+.iucn-code { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #e2711d; color: #fff; font-weight: 700; letter-spacing: .02em; }
+@media (max-width: 640px) { .iucn { flex-direction: column; align-items: flex-start; gap: 12px; } }
+@media (max-width: 1000px) { .nav { gap: 20px; } }
